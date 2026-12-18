@@ -56,6 +56,17 @@
   @keyframes g { to { transform:rotate(360deg); } }
   .filtro { margin:8px 2px; font-size:13px; color:var(--gris); }
   .filtro input { accent-color:var(--info); vertical-align:-2px; }
+  .lim { background:var(--tarjeta); margin:0 18px 4px; padding:14px; border-radius:18px; box-shadow:var(--sombra); }
+  .lim .cab { display:flex; justify-content:space-between; align-items:baseline; gap:8px; font-weight:650; }
+  .lim .pc { font-size:20px; font-weight:700; color:var(--c); }
+  .lim .barra { height:8px; border-radius:8px; background:var(--chip); margin:9px 0 6px; overflow:hidden; }
+  .lim .barra i { display:block; height:100%; background:var(--c); border-radius:8px; }
+  .lim p { margin:5px 0 0; font-size:12.5px; color:var(--gris); }
+  .lim .goo { font:11.5px ui-monospace,monospace; color:var(--gris); background:var(--fondo); padding:6px 8px; border-radius:8px; margin-top:7px; word-break:break-word; }
+  .lim button { width:100%; margin-top:12px; border:0; background:var(--info); color:#fff; font:inherit; font-weight:650; padding:12px; border-radius:13px; cursor:pointer; }
+  .lim button:disabled { opacity:.55; }
+  .lim .res { margin-top:9px; font-size:13px; }
+  .lim input { width:100%; margin-top:8px; padding:10px; border-radius:10px; border:1px solid var(--linea); background:var(--fondo); color:var(--tinta); font:14px ui-monospace,monospace; }
 </style>
 </head>
 <body>
@@ -90,6 +101,7 @@ function pintar(d){
   h+='<div class="semaforos">'+
      '<div class="sem '+ig.semaforo+'"><div class="cab"><span class="luz"></span>Instagram</div><div class="est">'+nombreSem(ig.semaforo)+'</div><p>'+esc(ig.resumen)+'</p>'+(ig.proximo?'<p>Próximo: '+esc(ig.proximo)+'</p>':'')+'</div>'+
      '<div class="sem '+yt.semaforo+'"><div class="cab"><span class="luz"></span>YouTube</div><div class="est">'+nombreSem(yt.semaforo)+'</div><p>'+esc(yt.resumen)+'</p></div></div>';
+  h+=tarjetaLimite(yt.limite);
   h+='<div class="tabs"><button class="on" data-s="ig">Instagram</button><button data-s="yt">YouTube</button><button data-s="gh">Ejecuciones</button></div>';
   h+='<section id="ig" class="on"><div class="filtro"><label><input type="checkbox" id="soloPend" checked> Ocultar publicados</label></div>';
   ig.filas.forEach(function(f){ h+='<div class="igf'+(f.estado==='Publicado'?' pub':'')+'">'+fila(f, f.enlace?' · <a href="'+esc(f.enlace)+'">Ver ›</a>':'')+'</div>'; });
@@ -111,6 +123,58 @@ function pintar(d){
   var chk=document.getElementById('soloPend');
   var aplica=function(){ document.querySelectorAll('.igf.pub').forEach(function(x){x.style.display=chk.checked?'none':'';}); };
   chk.onchange=aplica; aplica();
+  document.getElementById('relanzar').onclick=relanzar;
+}
+// ---- Límite de YouTube y botón «Relanzar subidas»
+var API='https://script.google.com/macros/s/AKfycbwEVOaVp1PNuhA16a7rcuoYxGzQUwneviXqHzWPCb_-6smBEomsByRdYg2DuPieQpiM/exec';
+(function(){ var m=location.hash.match(/k=([\w-]+)/)||location.hash.match(/^#([\w-]{16,})$/);
+  if(m){ try{ localStorage.setItem('clave',m[1]); }catch(e){} history.replaceState(null,'',location.pathname); } })();
+function clave(){ try{ return localStorage.getItem('clave')||''; }catch(e){ return ''; } }
+function tarjetaLimite(L){
+  var h='', c='verde';
+  if(L){
+    if(L.topado) c='rojo'; else if(L.porcentaje!=null && L.porcentaje>=80) c='ambar';
+    var pc = L.porcentaje!=null ? L.porcentaje+' %' : (L.topado?'Topado':'—');
+    h+='<div class="cab"><span>Límite de subidas de YouTube</span><span class="pc">'+esc(pc)+'</span></div>';
+    if(L.porcentaje!=null) h+='<div class="barra"><i style="width:'+Math.max(3,L.porcentaje)+'%"></i></div>';
+    h+='<p><b>'+L.subidas24+'</b> vídeo'+(L.subidas24===1?'':'s')+' subido'+(L.subidas24===1?'':'s')+' al canal en las últimas 24 h'+
+       (L.tope?' · tope medido: <b>'+L.tope+'</b> ('+esc(L.medido)+')':' · YouTube no dice el tope: lo mediré la primera vez que salte')+'</p>';
+    if(L.topado){
+      h+='<p>⛔ <b>'+(L.tipo==='cuota'?'Cuota diaria de la API agotada':'YouTube ha dicho «límite de subidas del canal»')+'</b>'+
+         (L.libera?' · se libera hacia el <b>'+esc(L.libera)+'</b>':'')+(L.probableHueco?' · por mis cuentas ya hay hueco para '+L.probableHueco:'')+'</p>';
+      if(L.google) h+='<div class="goo">Google: '+esc(L.google)+'</div>';
+    } else h+='<p>✅ Sin límite ahora mismo.</p>';
+    h+='<p>'+L.pendientes+' vídeo'+(L.pendientes===1?'':'s')+' pendiente'+(L.pendientes===1?'':'s')+' de subir'+
+       (L.proximaPasada?' · reintento automático: '+esc(L.proximaPasada):' · pasada automática cada 3 h')+
+       (L.relanzado?' · último relanzado a mano: '+esc(L.relanzado):'')+'</p>';
+  } else {
+    h+='<div class="cab"><span>Subidas a YouTube</span></div><p>El subidor pasa solo cada 3 horas.</p>';
+  }
+  var aviso = L&&L.topado&&!L.probableHueco ? 'Relanzar igualmente' : 'Relanzar subidas pendientes';
+  h+='<button id="relanzar" type="button">↻ '+aviso+'</button><div class="res" id="relres"></div>';
+  return '<div class="lim '+c+'">'+h+'</div>';
+}
+function relanzar(){
+  var res=document.getElementById('relres'), b=document.getElementById('relanzar');
+  var k=clave();
+  if(!k){
+    res.innerHTML='Pega la clave de la web (solo la primera vez en este móvil):<input id="clavein" autocomplete="off" autocapitalize="off" spellcheck="false"><button id="claveok" type="button">Guardar y relanzar</button>';
+    document.getElementById('claveok').onclick=function(){ var v=document.getElementById('clavein').value.trim();
+      if(!v) return; try{ localStorage.setItem('clave',v); }catch(e){} relanzar(); };
+    return;
+  }
+  b.disabled=true; res.textContent='Lanzando…';
+  fetch(API,{method:'POST',credentials:'omit',body:JSON.stringify({k:k,accion:'subir'})})
+    .then(function(r){ return r.json(); })
+    .then(function(r){
+      if(r.mensaje==='Clave no válida.'){ try{ localStorage.removeItem('clave'); }catch(e){} }
+      res.innerHTML=(r.ok?'✅ ':'⚠️ ')+esc(r.mensaje)+(r.ok?' <a href="#" id="verej">Ver ejecuciones ›</a>':'');
+      var v=document.getElementById('verej'); if(v) v.onclick=function(ev){ ev.preventDefault(); document.querySelector('.tabs button[data-s=gh]').click(); };
+      b.disabled=false;
+    })
+    .catch(function(){   // Safari a veces no deja leer la respuesta de Google: abrir la página de confirmación
+      location.href=API+'?k='+encodeURIComponent(k)+'&accion=subir';
+    });
 }
 var ultima=0;
 function cargar(){
