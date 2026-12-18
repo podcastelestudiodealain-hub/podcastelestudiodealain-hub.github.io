@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Estado · El estudio de Alain</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Estado">
+<base target="_top">
+<style>
+  :root { --ok:#22a05a; --aviso:#e09a10; --mal:#e0524f; --info:#5b7fc0; --fondo:#f4f3ef; --tarjeta:#ffffff; --tinta:#1c1c1e; --gris:#6e6e73; --linea:rgba(0,0,0,.06); --chip:#efeee9; --tab:#e7e5df; --sombra:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.04); }
+  html.oscuro { --ok:#34c27a; --aviso:#f2b134; --mal:#ff6b66; --info:#7f9fe0; --fondo:#0f1012; --tarjeta:#1b1c1f; --tinta:#f2f2f4; --gris:#9a9aa2; --linea:rgba(255,255,255,.07); --chip:#2a2b30; --tab:#232429; --sombra:0 1px 2px rgba(0,0,0,.4); }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body { margin:0; font:15px/1.45 -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, sans-serif; background:var(--fondo); color:var(--tinta); transition:background .2s,color .2s; padding-bottom:env(safe-area-inset-bottom); }
+  .wrap { max-width:640px; margin:0 auto; }
+  header { padding:22px 18px 6px; display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+  h1 { font-size:22px; letter-spacing:-.02em; margin:0; font-weight:700; }
+  .sub { color:var(--gris); font-size:13px; margin-top:2px; }
+  .modo { border:0; background:var(--tarjeta); color:var(--tinta); width:38px; height:38px; border-radius:12px; font-size:17px; box-shadow:var(--sombra); cursor:pointer; flex:none; }
+  .semaforos { display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:10px 18px; }
+  .sem { background:var(--tarjeta); border-radius:18px; padding:14px 14px 12px; box-shadow:var(--sombra); position:relative; overflow:hidden; }
+  .sem::before { content:""; position:absolute; inset:0 0 auto 0; height:3px; background:var(--c); }
+  .verde { --c:var(--ok); } .ambar { --c:var(--aviso); } .rojo { --c:var(--mal); }
+  .sem .cab { display:flex; align-items:center; gap:8px; font-weight:650; font-size:15px; }
+  .sem .luz { width:10px; height:10px; border-radius:50%; background:var(--c); box-shadow:0 0 0 4px color-mix(in srgb, var(--c) 20%, transparent); }
+  .sem .est { font-size:20px; font-weight:700; margin:8px 0 2px; color:var(--c); letter-spacing:-.01em; }
+  .sem p { margin:4px 0 0; font-size:12.5px; color:var(--gris); }
+  .tabs { display:flex; gap:4px; margin:12px 18px 0; padding:4px; background:var(--tab); border-radius:12px; }
+  .tabs button { flex:1; border:0; border-radius:9px; padding:8px 4px; background:transparent; color:var(--gris); font-weight:600; font-size:13.5px; cursor:pointer; }
+  .tabs button.on { background:var(--tarjeta); color:var(--tinta); box-shadow:var(--sombra); }
+  section { padding:6px 18px 34px; display:none; } section.on { display:block; }
+  .fila { background:var(--tarjeta); border-radius:14px; padding:11px 13px; margin:8px 0; box-shadow:var(--sombra); display:flex; gap:11px; align-items:flex-start; }
+  .fila .pt { width:8px; height:8px; border-radius:50%; margin-top:7px; flex:none; background:var(--info); }
+  .fila.ok .pt { background:var(--ok); } .fila.aviso .pt { background:var(--aviso); } .fila.mal .pt { background:var(--mal); }
+  .fila .cu { flex:1; min-width:0; }
+  .fila .t { font-weight:600; font-size:14.5px; } .fila .m { font-size:12.5px; color:var(--gris); margin-top:2px; }
+  .chip { display:inline-block; font-size:11.5px; font-weight:600; padding:2px 8px; border-radius:20px; background:var(--chip); color:var(--gris); margin-top:5px; }
+  .ok .chip { background:color-mix(in srgb, var(--ok) 15%, transparent); color:var(--ok); }
+  .aviso .chip { background:color-mix(in srgb, var(--aviso) 17%, transparent); color:var(--aviso); }
+  .mal .chip { background:color-mix(in srgb, var(--mal) 15%, transparent); color:var(--mal); }
+  h2 { font-size:12px; margin:20px 2px 4px; color:var(--gris); text-transform:uppercase; letter-spacing:.06em; font-weight:650; }
+  .err { background:color-mix(in srgb, var(--mal) 13%, var(--tarjeta)); color:var(--mal); margin:8px 18px; padding:10px 12px; border-radius:12px; font-size:13px; }
+  a { color:var(--info); text-decoration:none; font-weight:600; }
+  .cargando { padding:60px 18px; text-align:center; color:var(--gris); }
+  .cargando i { display:block; width:26px; height:26px; margin:0 auto 12px; border:3px solid var(--chip); border-top-color:var(--info); border-radius:50%; animation:g 0.8s linear infinite; }
+  @keyframes g { to { transform:rotate(360deg); } }
+  .filtro { margin:8px 2px; font-size:13px; color:var(--gris); }
+  .filtro input { accent-color:var(--info); vertical-align:-2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><h1>Estado de publicaciones</h1>
+  <div class="sub" id="gen">El estudio de Alain · cargando…</div></div>
+  <button class="modo" id="modo" type="button" aria-label="Cambiar modo claro u oscuro">🌙</button>
+</header>
+<div id="app"><div class="cargando"><i></i>Leyendo Drive, GitHub y YouTube…</div></div>
+</div>
+<script>
+(function(){
+  var g=null; try{ g=localStorage.getItem('modo'); }catch(e){}
+  var osc = g ? g==='oscuro' : (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+  function pon(o){ document.documentElement.classList.toggle('oscuro',o); document.getElementById('modo').textContent=o?'☀️':'🌙'; }
+  pon(osc);
+  document.getElementById('modo').onclick=function(){ osc=!osc; pon(osc); try{ localStorage.setItem('modo',osc?'oscuro':'claro'); }catch(e){} };
+})();
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+function nombreSem(s){ return s==='verde'?'Todo bien':(s==='ambar'?'Revisar':'Problema'); }
+function fila(f, extra){
+  return '<div class="fila '+f.nivel+'"><span class="pt"></span><div class="cu"><div class="t">'+(f.n?'#'+f.n+' · ':'')+esc(f.titulo)+'</div>'+
+         '<div class="m">'+esc(f.cuando||'')+(extra||'')+'</div><span class="chip">'+esc(f.estado)+'</span></div></div>';
+}
+function pintar(d){
+  document.getElementById('gen').textContent = 'El estudio de Alain · actualizado '+d.generado;
+  var ig=d.instagram, yt=d.youtube, h='';
+  d.errores.forEach(function(e){ h+='<div class="err">'+esc(e)+'</div>'; });
+  h+='<div class="semaforos">'+
+     '<div class="sem '+ig.semaforo+'"><div class="cab"><span class="luz"></span>Instagram</div><div class="est">'+nombreSem(ig.semaforo)+'</div><p>'+esc(ig.resumen)+'</p>'+(ig.proximo?'<p>Próximo: '+esc(ig.proximo)+'</p>':'')+'</div>'+
+     '<div class="sem '+yt.semaforo+'"><div class="cab"><span class="luz"></span>YouTube</div><div class="est">'+nombreSem(yt.semaforo)+'</div><p>'+esc(yt.resumen)+'</p></div></div>';
+  h+='<div class="tabs"><button class="on" data-s="ig">Instagram</button><button data-s="yt">YouTube</button><button data-s="gh">Ejecuciones</button></div>';
+  h+='<section id="ig" class="on"><div class="filtro"><label><input type="checkbox" id="soloPend" checked> Ocultar publicados</label></div>';
+  ig.filas.forEach(function(f){ h+='<div class="igf'+(f.estado==='Publicado'?' pub':'')+'">'+fila(f, f.enlace?' · <a href="'+esc(f.enlace)+'">Ver ›</a>':'')+'</div>'; });
+  h+='</section><section id="yt"><h2>Capítulos completos</h2>';
+  (yt.capitulos||[]).forEach(function(f){ h+=fila(f, f.url?' · <a href="'+f.url+'">Ver ›</a>':''); });
+  h+='<h2>Shorts y teasers</h2>';
+  yt.filas.forEach(function(f){ h+=fila(f, f.url?' · <a href="'+f.url+'">Ver ›</a>':''); });
+  h+='</section><section id="gh"><h2>Últimas ejecuciones del publicador</h2>';
+  ig.ejecuciones.forEach(function(e){
+    var nivel = e.resultado==='ok'?'ok':(e.resultado==='en curso'?'info':(e.resultado==='cancelled'?'aviso':'mal'));
+    h+='<div class="fila '+nivel+'"><span class="pt"></span><div class="cu"><div class="t">'+esc(e.cuando)+' · '+esc(e.tipo)+'</div><div class="m"><a href="'+esc(e.url)+'">Abrir en GitHub ›</a></div><span class="chip">'+esc(e.resultado)+'</span></div></div>';
+  });
+  h+='</section>';
+  document.getElementById('app').innerHTML=h;
+  document.querySelectorAll('.tabs button').forEach(function(b){ b.onclick=function(){
+    document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on',x===b);});
+    document.querySelectorAll('section').forEach(function(s){s.classList.toggle('on',s.id===b.dataset.s);});
+  };});
+  var chk=document.getElementById('soloPend');
+  var aplica=function(){ document.querySelectorAll('.igf.pub').forEach(function(x){x.style.display=chk.checked?'none':'';}); };
+  chk.onchange=aplica; aplica();
+}
+var API='https://script.google.com/macros/s/AKfycbwEVOaVp1PNuhA16a7rcuoYxGzQUwneviXqHzWPCb_-6smBEomsByRdYg2DuPieQpiM/exec';
+var CLAVE=(location.hash||'').replace(/^#/,'');
+try{ if(CLAVE) localStorage.setItem('clave',CLAVE); else CLAVE=localStorage.getItem('clave')||''; }catch(e){}
+var ultima=0;
+function cargar(){
+  if(!CLAVE){ document.getElementById('app').innerHTML='<div class="err">Enlace no válido: abre el enlace completo que te pasaron.</div>'; return; }
+  ultima=Date.now();
+  fetch(API+'?f=json&k='+encodeURIComponent(CLAVE),{credentials:'omit',cache:'no-store'})
+    .then(function(r){ if(!r.ok) throw new Error('Google respondió '+r.status); return r.json(); })
+    .then(pintar)
+    .catch(function(e){ document.getElementById('app').innerHTML='<div class="err">No se pudo cargar: '+esc(e.message)+'. Si el enlace es correcto, vuelve a probar en un minuto.</div>'; });
+}
+cargar();
+document.addEventListener('visibilitychange',function(){ if(!document.hidden && Date.now()-ultima>120000) cargar(); });
+</script>
+</body>
+</html>
