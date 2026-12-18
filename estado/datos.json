@@ -1,5 +1,5 @@
 {
-  "generado": "18/12/2026 10:26",
+  "generado": "18/12/2026 11:11",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -477,9 +477,27 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "18/12 10:51",
+        "tipo": "manual",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50270157464"
+      },
+      {
+        "cuando": "18/12 10:50",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50270082526"
+      },
+      {
+        "cuando": "18/12 10:49",
+        "tipo": "manual",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50269895547"
+      },
+      {
         "cuando": "18/12 10:26",
         "tipo": "automática",
-        "resultado": "en curso",
+        "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50266195345"
       },
       {
@@ -547,24 +565,6 @@
         "tipo": "manual",
         "resultado": "failure",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50204811496"
-      },
-      {
-        "cuando": "18/12 01:47",
-        "tipo": "manual",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50195573563"
-      },
-      {
-        "cuando": "18/12 01:13",
-        "tipo": "manual",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50190366414"
-      },
-      {
-        "cuando": "18/12 01:08",
-        "tipo": "manual",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50189483894"
       }
     ]
   },
@@ -999,5 +999,5 @@
       }
     ]
   },
-  "comprobado": "18/12/2026 10:26"
+  "comprobado": "18/12/2026 11:11"
 }
