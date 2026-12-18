@@ -101,17 +101,13 @@ function pintar(d){
   var aplica=function(){ document.querySelectorAll('.igf.pub').forEach(function(x){x.style.display=chk.checked?'none':'';}); };
   chk.onchange=aplica; aplica();
 }
-var API='https://script.google.com/macros/s/AKfycbwEVOaVp1PNuhA16a7rcuoYxGzQUwneviXqHzWPCb_-6smBEomsByRdYg2DuPieQpiM/exec';
-var CLAVE=(location.hash||'').replace(/^#/,'');
-try{ if(CLAVE) localStorage.setItem('clave',CLAVE); else CLAVE=localStorage.getItem('clave')||''; }catch(e){}
 var ultima=0;
 function cargar(){
-  if(!CLAVE){ document.getElementById('app').innerHTML='<div class="err">Enlace no válido: abre el enlace completo que te pasaron.</div>'; return; }
   ultima=Date.now();
-  fetch(API+'?f=json&k='+encodeURIComponent(CLAVE),{credentials:'omit',cache:'no-store'})
-    .then(function(r){ if(!r.ok) throw new Error('Google respondió '+r.status); return r.json(); })
+  fetch('datos.json?t='+Date.now(),{cache:'no-store'})
+    .then(function(r){ if(!r.ok) throw new Error('aún no hay datos ('+r.status+')'); return r.json(); })
     .then(pintar)
-    .catch(function(e){ document.getElementById('app').innerHTML='<div class="err">No se pudo cargar: '+esc(e.message)+'. Si el enlace es correcto, vuelve a probar en un minuto.</div>'; });
+    .catch(function(e){ document.getElementById('app').innerHTML='<div class="err">No se pudo cargar: '+esc(e.message)+'. Vuelve a probar en unos minutos.</div>'; });
 }
 cargar();
 document.addEventListener('visibilitychange',function(){ if(!document.hidden && Date.now()-ultima>120000) cargar(); });

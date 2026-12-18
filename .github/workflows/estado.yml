@@ -1,0 +1,44 @@
+name: Datos de la web de estado
+# Copia cada 15 min el estado de publicaciones (Apps Script de la cuenta del podcast) en estado/datos.json,
+# para que la página lo lea desde aquí mismo y no tenga que llamar a Google desde el navegador.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/estado.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: datos-estado
+  cancel-in-progress: false
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer el estado
+        env:
+          CLAVE: ${{ secrets.CLAVE_WEB }}
+        run: |
+          if [ -z "$CLAVE" ]; then echo "Falta el secreto CLAVE_WEB (Settings → Secrets and variables → Actions)"; exit 1; fi
+          API='https://script.google.com/macros/s/AKfycbwEVOaVp1PNuhA16a7rcuoYxGzQUwneviXqHzWPCb_-6smBEomsByRdYg2DuPieQpiM/exec'
+          for i in 1 2 3; do
+            curl -sSL --max-time 120 "$API?f=json&k=$CLAVE" -o nuevo.json && jq -e '.instagram' nuevo.json >/dev/null && break
+            sleep 20
+          done
+          jq -e '.instagram' nuevo.json >/dev/null
+          jq --arg c "$(TZ=Europe/Madrid date '+%d/%m/%Y %H:%M')" '. + {comprobado: $c}' nuevo.json > estado/datos.json
+          rm nuevo.json
+      - name: Guardar si ha cambiado
+        run: |
+          if [ -n "$(git status --porcelain estado/datos.json)" ] && \
+             ! cmp -s <(git show HEAD:estado/datos.json 2>/dev/null | jq -S 'del(.generado,.comprobado)') <(jq -S 'del(.generado,.comprobado)' estado/datos.json) 2>/dev/null; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add estado/datos.json
+            git commit -q -m "Estado: datos $(date -u '+%Y-%m-%d %H:%M') UTC"
+            for i in 1 2 3; do git push && break; git pull --rebase -q; done
+          else
+            echo "Sin cambios"
+          fi
