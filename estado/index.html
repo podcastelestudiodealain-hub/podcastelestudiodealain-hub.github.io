@@ -21,6 +21,12 @@
   h1 { font-size:22px; letter-spacing:-.02em; margin:0; font-weight:700; }
   .sub { color:var(--gris); font-size:13px; margin-top:2px; }
   .modo { border:0; background:var(--tarjeta); color:var(--tinta); width:38px; height:38px; border-radius:12px; font-size:17px; box-shadow:var(--sombra); cursor:pointer; flex:none; }
+  .botones { display:flex; gap:8px; flex:none; }
+  .avisos { background:var(--tarjeta); margin:8px 18px; padding:14px; border-radius:16px; box-shadow:var(--sombra); font-size:14px; line-height:1.45; }
+  .avisos p { margin:0 0 10px; } .avisos ol { margin:0 0 10px; padding-left:20px; }
+  .avisos button { border:0; background:var(--info); color:#fff; font:inherit; font-weight:600; padding:10px 14px; border-radius:12px; cursor:pointer; margin:2px 6px 6px 0; }
+  .avisos button.sec { background:var(--chip); color:var(--tinta); }
+  .avisos textarea { width:100%; height:92px; font:12px ui-monospace,monospace; border-radius:10px; border:1px solid var(--linea); background:var(--fondo); color:var(--tinta); padding:8px; }
   .semaforos { display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:10px 18px; }
   .sem { background:var(--tarjeta); border-radius:18px; padding:14px 14px 12px; box-shadow:var(--sombra); position:relative; overflow:hidden; }
   .sem::before { content:""; position:absolute; inset:0 0 auto 0; height:3px; background:var(--c); }
@@ -57,8 +63,10 @@
 <header>
   <div><h1>Estado de publicaciones</h1>
   <div class="sub" id="gen">El estudio de Alain · cargando…</div></div>
-  <button class="modo" id="modo" type="button" aria-label="Cambiar modo claro u oscuro">🌙</button>
+  <div class="botones"><button class="modo" id="campana" type="button" aria-label="Avisos en el móvil">🔔</button>
+  <button class="modo" id="modo" type="button" aria-label="Cambiar modo claro u oscuro">🌙</button></div>
 </header>
+<div id="avisos" class="avisos" hidden></div>
 <div id="app"><div class="cargando"><i></i>Leyendo Drive, GitHub y YouTube…</div></div>
 </div>
 <script>
@@ -113,6 +121,50 @@ function cargar(){
     .catch(function(e){ document.getElementById('app').innerHTML='<div class="err">No se pudo cargar: '+esc(e.message)+'. Vuelve a probar en unos minutos.</div>'; });
 }
 cargar();
+
+(function(){
+  var VAPID='BPmlRCWDeYVU-4i6HMLrwSgbjKe02mGPRm6co7TMcQLYvLCch7Qe-JuaiQ6AK7HVXJYFftffH8stg0BPvS-8kJY';
+  var caja=document.getElementById('avisos');
+  function b64(s){ s=s.replace(/-/g,'+').replace(/_/g,'/'); while(s.length%4) s+='='; var r=atob(s), a=new Uint8Array(r.length); for(var i=0;i<r.length;i++) a[i]=r.charCodeAt(i); return a; }
+  function pinta(h){ caja.innerHTML=h; caja.hidden=false; }
+  function enApp(){ return window.navigator.standalone===true || (window.matchMedia && matchMedia('(display-mode: standalone)').matches); }
+  function muestra(sub){
+    var txt=JSON.stringify(sub);
+    pinta('<p><b>✅ Avisos activados en este móvil.</b> Falta un paso (solo una vez): copia este código y pégalo en GitHub.</p>'+
+      '<textarea id="subtxt" readonly></textarea><div><button id="copiar" type="button">Copiar código</button>'+
+      '<button id="probar" type="button" class="sec">Aviso de prueba aquí</button></div>'+
+      '<ol><li>Abre <a href="https://github.com/podcastelestudiodealain-hub/reels-instagram/settings/secrets/actions">los secretos del publicador</a>.</li>'+
+      '<li>Crea (o edita) <b>PUSH_SUB</b> y pega el código.</li></ol>');
+    document.getElementById('subtxt').value=txt;
+    document.getElementById('copiar').onclick=function(){ var t=document.getElementById('subtxt'); t.select();
+      (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(function(){ document.getElementById('copiar').textContent='Copiado ✓'; },
+        function(){ document.execCommand('copy'); document.getElementById('copiar').textContent='Copiado ✓'; }); };
+    document.getElementById('probar').onclick=function(){ navigator.serviceWorker.ready.then(function(r){ r.showNotification('Prueba · El estudio de Alain',{body:'Así llegarán los avisos de Reels y YouTube.',icon:'icono-192.png'}); }); };
+  }
+  function activar(){
+    Notification.requestPermission().then(function(p){
+      if(p!=='granted'){ pinta('<p>Has dicho que no a las notificaciones. Para cambiarlo: Ajustes del iPhone → Notificaciones → Estado.</p>'); return; }
+      return navigator.serviceWorker.register('sw.js').then(function(){ return navigator.serviceWorker.ready; }).then(function(r){
+        return r.pushManager.getSubscription().then(function(s){ return s || r.pushManager.subscribe({userVisibleOnly:true, applicationServerKey:b64(VAPID)}); });
+      }).then(muestra);
+    }).catch(function(e){ pinta('<p>No se pudieron activar los avisos: '+esc(String(e&&e.message||e))+'</p>'); });
+  }
+  document.getElementById('campana').onclick=function(){
+    if(!caja.hidden){ caja.hidden=true; return; }
+    if(!('serviceWorker' in navigator) || !('PushManager' in window) || !window.Notification){
+      pinta(enApp()?'<p>Este navegador no admite avisos. En el iPhone hace falta iOS 16.4 o posterior.</p>':
+        '<p><b>Para recibir avisos en el iPhone:</b></p><ol><li>Abre esta página en <b>Safari</b>.</li><li>Pulsa <b>Compartir → Añadir a pantalla de inicio</b>.</li><li>Abre la web <b>desde el icono</b> y vuelve a pulsar 🔔.</li></ol>');
+      return;
+    }
+    if(Notification.permission==='granted'){
+      navigator.serviceWorker.register('sw.js').then(function(){ return navigator.serviceWorker.ready; })
+        .then(function(r){ return r.pushManager.getSubscription(); }).then(function(s){ s?muestra(s):activar(); });
+      return;
+    }
+    pinta('<p>Te avisaré en este móvil cuando se publique un Reel o se suban los vídeos de YouTube, y si algo falla.</p><button id="activar" type="button">Activar avisos</button>');
+    document.getElementById('activar').onclick=activar;
+  };
+})();
 document.addEventListener('visibilitychange',function(){ if(!document.hidden && Date.now()-ultima>120000) cargar(); });
 </script>
 </body>
