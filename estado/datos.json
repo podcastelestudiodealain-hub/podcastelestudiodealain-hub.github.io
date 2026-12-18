@@ -1,0 +1,973 @@
+{
+  "generado": "18/12/2026 02:25",
+  "errores": [],
+  "instagram": {
+    "semaforo": "verde",
+    "resumen": "0 publicados · 49 programados",
+    "proximo": "#4 · sáb 16/01 19:00 · Películas a medida con IA: el miedo de los actores",
+    "filas": [
+      {
+        "n": 1,
+        "cuando": "mié 13/01 19:00",
+        "titulo": "Maribel Salas: Actrices sin miedo",
+        "estado": "En Business Suite",
+        "nivel": "info",
+        "enlace": "",
+        "video": ""
+      },
+      {
+        "n": 2,
+        "cuando": "jue 14/01 19:00",
+        "titulo": "Iba a dejar la interpretación... y sonó el teléfono",
+        "estado": "En Business Suite",
+        "nivel": "info",
+        "enlace": "",
+        "video": ""
+      },
+      {
+        "n": 3,
+        "cuando": "vie 15/01 19:00",
+        "titulo": "El miedo a que no vuelva a sonar el teléfono",
+        "estado": "En Business Suite",
+        "nivel": "info",
+        "enlace": "",
+        "video": ""
+      },
+      {
+        "n": 4,
+        "cuando": "sáb 16/01 19:00",
+        "titulo": "Películas a medida con IA: el miedo de los actores",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "04_01-16_05_peliculas-a-medida-con-ia-el-miedo-de-lo.mp4"
+      },
+      {
+        "n": 5,
+        "cuando": "dom 17/01 19:00",
+        "titulo": "Ser feliz es una cuestión de actitud",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "05_01-17_12_ser-feliz-es-una-cuestion-de-actitud.mp4"
+      },
+      {
+        "n": 6,
+        "cuando": "lun 18/01 19:00",
+        "titulo": "Influencers en el Festival de Cine de Málaga: \"preocúpate de dónde vas\"",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "06_01-18_04_influencers-en-el-festival-de-cine-de-ma.mp4"
+      },
+      {
+        "n": 7,
+        "cuando": "mar 19/01 19:00",
+        "titulo": "Educar sin manual: lo que aprendí de mi hijo",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "07_01-19_11_educar-sin-manual-lo-que-aprendi-de-mi-h.mp4"
+      },
+      {
+        "n": 8,
+        "cuando": "mié 20/01 19:00",
+        "titulo": "¿Contratan actores por sus seguidores?",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "08_01-20_13_contratan-actores-por-sus-seguidores.mp4"
+      },
+      {
+        "n": 9,
+        "cuando": "jue 21/01 19:00",
+        "titulo": "Me llamaron para imitar sin ser imitadora",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "09_01-21_09_me-llamaron-para-imitar-sin-ser-imitador.mp4"
+      },
+      {
+        "n": 10,
+        "cuando": "vie 22/01 19:00",
+        "titulo": "El director que te hacía cambiar... y volver a lo tuyo",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "10_01-22_02_el-director-que-te-hacia-cambiar-y-volve.mp4"
+      },
+      {
+        "n": 11,
+        "cuando": "sáb 23/01 19:00",
+        "titulo": "El síndrome del impostor de una actriz con 60 años",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "11_01-23_10_el-sindrome-del-impostor-de-una-actriz-c.mp4"
+      },
+      {
+        "n": 12,
+        "cuando": "dom 24/01 19:00",
+        "titulo": "\"La gente tiene la piel muy fina\": el humor hoy",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "12_01-24_07_la-gente-tiene-la-piel-muy-fina-el-humor.mp4"
+      },
+      {
+        "n": 13,
+        "cuando": "lun 25/01 19:00",
+        "titulo": "Cómo Vaya Semanita hizo reír a un país dividido",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "13_01-25_08_como-vaya-semanita-hizo-reir-a-un-pais-d.mp4"
+      },
+      {
+        "n": 14,
+        "cuando": "mié 27/01 19:00",
+        "titulo": "¿Era mejor la música de antes que la de ahora?",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "14_01-27_teaser_9x16.mp4"
+      },
+      {
+        "n": 15,
+        "cuando": "jue 28/01 19:00",
+        "titulo": "Cuando fuimos a Eurovisión el año del Chiquilicuatre",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "15_01-28_13_cuando-fuimos-a-eurovision-el-ano-del-ch.mp4"
+      },
+      {
+        "n": 16,
+        "cuando": "vie 29/01 19:00",
+        "titulo": "Estrenaron su disco y una semana después, el COVID",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "16_01-29_04_estrenaron-su-disco-y-una-semana-despues.mp4"
+      },
+      {
+        "n": 17,
+        "cuando": "sáb 30/01 19:00",
+        "titulo": "Una semana para Eurovisión y vestida de payaso",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "17_01-30_14_una-semana-para-eurovision-y-vestida-de-.mp4"
+      },
+      {
+        "n": 18,
+        "cuando": "dom 31/01 19:00",
+        "titulo": "\"Quiero abandonar todos los días de mi vida\"",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "18_01-31_01_quiero-abandonar-todos-los-dias-de-mi-vi.mp4"
+      },
+      {
+        "n": 19,
+        "cuando": "lun 01/02 19:00",
+        "titulo": "La música es un animal que te consume",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "19_02-01_07_la-musica-es-un-animal-que-te-consume.mp4"
+      },
+      {
+        "n": 20,
+        "cuando": "mar 02/02 19:00",
+        "titulo": "¿Artistas de IA en 20 años? Nadie sabrá qué es real",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "20_02-02_02_artistas-de-ia-en-20-anos-nadie-sabra-qu.mp4"
+      },
+      {
+        "n": 21,
+        "cuando": "mié 03/02 19:00",
+        "titulo": "La suerte no existe: preparación y oportunidad",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "21_02-03_12_la-suerte-no-existe-preparacion-y-oportu.mp4"
+      },
+      {
+        "n": 22,
+        "cuando": "jue 04/02 19:00",
+        "titulo": "Tu videoclip cuesta mil horas y lo ven 20 personas",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "22_02-04_05_tu-videoclip-cuesta-mil-horas-y-lo-ven-2.mp4"
+      },
+      {
+        "n": 23,
+        "cuando": "vie 05/02 19:00",
+        "titulo": "Rompamos el edadismo: Springsteen sí, Madonna ¿no?",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "23_02-05_09_rompamos-el-edadismo-springsteen-si-mado.mp4"
+      },
+      {
+        "n": 24,
+        "cuando": "sáb 06/02 19:00",
+        "titulo": "La industria te exprime como a las vacas",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "24_02-06_03_la-industria-te-exprime-como-a-las-vacas.mp4"
+      },
+      {
+        "n": 25,
+        "cuando": "dom 07/02 19:00",
+        "titulo": "¿Artistas o productos? Sin producción no suenan",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "25_02-07_10_artistas-o-productos-sin-produccion-no-s.mp4"
+      },
+      {
+        "n": 26,
+        "cuando": "lun 08/02 19:00",
+        "titulo": "Ojalá tener otro trabajo: la cara B de vivir de la música",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "26_02-08_08_ojala-tener-otro-trabajo-la-cara-b-de-vi.mp4"
+      },
+      {
+        "n": 27,
+        "cuando": "mié 10/02 19:00",
+        "titulo": "Periodistas. ¿Morirá el oficio?",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "27_02-10_teaser_9x16.mp4"
+      },
+      {
+        "n": 28,
+        "cuando": "jue 11/02 19:00",
+        "titulo": "¿Son de fiar los periodistas? Responde la calle",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "28_02-11_11_son-de-fiar-los-periodistas-responde-la-.mp4"
+      },
+      {
+        "n": 29,
+        "cuando": "vie 12/02 19:00",
+        "titulo": "Cuando todos veíamos lo mismo a la vez",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "29_02-12_12_cuando-todos-veiamos-lo-mismo-a-la-vez.mp4"
+      },
+      {
+        "n": 30,
+        "cuando": "sáb 13/02 19:00",
+        "titulo": "Una dana, TikTok y la campaña de desinformación",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "30_02-13_15_una-dana-tiktok-y-la-campana-de-desinfor.mp4"
+      },
+      {
+        "n": 31,
+        "cuando": "dom 14/02 19:00",
+        "titulo": "La losa de la audiencia: me juego el puesto cada día",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "31_02-14_16_la-losa-de-la-audiencia-me-juego-el-pues.mp4"
+      },
+      {
+        "n": 32,
+        "cuando": "lun 15/02 19:00",
+        "titulo": "¿Estudiar periodismo? Dos periodistas dicen que no",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "32_02-15_02_estudiar-periodismo-dos-periodistas-dice.mp4"
+      },
+      {
+        "n": 33,
+        "cuando": "mar 16/02 19:00",
+        "titulo": "Ahora todo el mundo opina... con altavoz",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "33_02-16_04_ahora-todo-el-mundo-opina-con-altavoz.mp4"
+      },
+      {
+        "n": 34,
+        "cuando": "mié 17/02 19:00",
+        "titulo": "TikTok no es un medio de comunicación",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "34_02-17_14_tiktok-no-es-un-medio-de-comunicacion.mp4"
+      },
+      {
+        "n": 35,
+        "cuando": "jue 18/02 19:00",
+        "titulo": "El periodista que no deja hablar al entrevistado",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "35_02-18_08_el-periodista-que-no-deja-hablar-al-entr.mp4"
+      },
+      {
+        "n": 36,
+        "cuando": "vie 19/02 19:00",
+        "titulo": "\"Ya no se puede decir nada\", dicen diciéndolo",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "36_02-19_07_ya-no-se-puede-decir-nada-dicen-diciendo.mp4"
+      },
+      {
+        "n": 37,
+        "cuando": "sáb 20/02 19:00",
+        "titulo": "Una red social no es un medio de comunicación",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "37_02-20_05_una-red-social-no-es-un-medio-de-comunic.mp4"
+      },
+      {
+        "n": 38,
+        "cuando": "dom 21/02 19:00",
+        "titulo": "\"No te creas nada\": ¿quién gana con eso?",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "38_02-21_01_no-te-creas-nada-quien-gana-con-eso.mp4"
+      },
+      {
+        "n": 39,
+        "cuando": "lun 22/02 19:00",
+        "titulo": "\"Nos ocultan información\": no es verdad",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "39_02-22_09_nos-ocultan-informacion-no-es-verdad.mp4"
+      },
+      {
+        "n": 40,
+        "cuando": "mié 24/02 19:00",
+        "titulo": "¿Viajar por trabajo es un sueño?",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "40_02-24_teaser_9x16.mp4"
+      },
+      {
+        "n": 41,
+        "cuando": "jue 25/02 19:00",
+        "titulo": "¿Quién paga los viajes de los influencers?",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "41_02-25_01_quien-paga-los-viajes-de-los-influencers.mp4"
+      },
+      {
+        "n": 42,
+        "cuando": "vie 26/02 19:00",
+        "titulo": "Viajar para trabajar es 24 horas: lo que no se ve",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "42_02-26_12_viajar-para-trabajar-es-24-horas-lo-que-.mp4"
+      },
+      {
+        "n": 43,
+        "cuando": "sáb 27/02 19:00",
+        "titulo": "La foto con tiburones en Maldivas esconde algo feo",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "43_02-27_03_la-foto-con-tiburones-en-maldivas-escond.mp4"
+      },
+      {
+        "n": 44,
+        "cuando": "dom 28/02 19:00",
+        "titulo": "Fontana di Trevi: pensé que moríamos todos",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "44_02-28_06_fontana-di-trevi-pense-que-moriamos-todo.mp4"
+      },
+      {
+        "n": 45,
+        "cuando": "lun 01/03 19:00",
+        "titulo": "Lo que México y Bali enseñan sobre la muerte",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "45_03-01_02_lo-que-mexico-y-bali-ensenan-sobre-la-mu.mp4"
+      },
+      {
+        "n": 46,
+        "cuando": "mar 02/03 19:00",
+        "titulo": "A veces no quiero ir de viaje: la cara B",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "46_03-02_05_a-veces-no-quiero-ir-de-viaje-la-cara-b.mp4"
+      },
+      {
+        "n": 47,
+        "cuando": "mié 03/03 19:00",
+        "titulo": "Una pareja gay en Dubai: lo que nos dijeron en el hotel",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "47_03-03_09_una-pareja-gay-en-dubai-lo-que-nos-dijer.mp4"
+      },
+      {
+        "n": 48,
+        "cuando": "jue 04/03 19:00",
+        "titulo": "Lo que pasa en el aeropuerto de México con un dron",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "48_03-04_11_lo-que-pasa-en-el-aeropuerto-de-mexico-c.mp4"
+      },
+      {
+        "n": 49,
+        "cuando": "vie 05/03 19:00",
+        "titulo": "Ver animales es un privilegio, no un derecho",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "49_03-05_04_ver-animales-es-un-privilegio-no-un-dere.mp4"
+      },
+      {
+        "n": 50,
+        "cuando": "sáb 06/03 19:00",
+        "titulo": "50 segundos de vídeo, 3 semanas de trabajo",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "50_03-06_07_50-segundos-de-video-3-semanas-de-trabaj.mp4"
+      },
+      {
+        "n": 51,
+        "cuando": "dom 07/03 19:00",
+        "titulo": "El 10% que mueve el 16% del turismo",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "51_03-07_10_el-10-que-mueve-el-16-del-turismo.mp4"
+      },
+      {
+        "n": 52,
+        "cuando": "lun 08/03 19:00",
+        "titulo": "Aterrizamos en Las Vegas tras el tiroteo",
+        "estado": "Programado",
+        "nivel": "ok",
+        "enlace": "",
+        "video": "52_03-08_08_aterrizamos-en-las-vegas-tras-el-tiroteo.mp4"
+      }
+    ],
+    "ejecuciones": [
+      {
+        "cuando": "18/12 01:47",
+        "tipo": "manual",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50195573563"
+      },
+      {
+        "cuando": "18/12 01:13",
+        "tipo": "manual",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50190366414"
+      },
+      {
+        "cuando": "18/12 01:08",
+        "tipo": "manual",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50189483894"
+      },
+      {
+        "cuando": "18/12 00:59",
+        "tipo": "manual",
+        "resultado": "cancelled",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50188216264"
+      },
+      {
+        "cuando": "18/12 00:57",
+        "tipo": "manual",
+        "resultado": "failure",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50187817341"
+      },
+      {
+        "cuando": "18/12 00:54",
+        "tipo": "manual",
+        "resultado": "failure",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50187439069"
+      },
+      {
+        "cuando": "18/12 00:51",
+        "tipo": "manual",
+        "resultado": "failure",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50187030312"
+      },
+      {
+        "cuando": "18/12 00:35",
+        "tipo": "manual",
+        "resultado": "failure",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50184436652"
+      },
+      {
+        "cuando": "18/12 00:33",
+        "tipo": "manual",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50184205897"
+      },
+      {
+        "cuando": "18/12 00:24",
+        "tipo": "manual",
+        "resultado": "failure",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50182758124"
+      }
+    ]
+  },
+  "youtube": {
+    "semaforo": "ambar",
+    "resumen": "9 de 52 Shorts subidos · 43 por subir (la app los sube poco a poco) · 1 capítulos completos",
+    "filas": [
+      {
+        "n": 1,
+        "titulo": "Maribel Salas: Actrices sin miedo",
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mié 13/01 19:00",
+        "url": "https://youtu.be/fDoo9vQnD_Q"
+      },
+      {
+        "n": 2,
+        "titulo": "Iba a dejar la interpretación... y sonó el teléfono",
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "jue 14/01 19:00",
+        "url": "https://youtu.be/IzDgM6R6ECE"
+      },
+      {
+        "n": 3,
+        "titulo": "El miedo a que no vuelva a sonar el teléfono",
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "vie 15/01 19:00",
+        "url": "https://youtu.be/tqextrwTzCY"
+      },
+      {
+        "n": 4,
+        "titulo": "Películas a medida con IA: el miedo de los actores",
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "sáb 16/01 19:00",
+        "url": "https://youtu.be/yBfiTDDaFF4"
+      },
+      {
+        "n": 5,
+        "titulo": "Ser feliz es una cuestión de actitud",
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "dom 17/01 19:00",
+        "url": "https://youtu.be/mhoEPnDUjME"
+      },
+      {
+        "n": 6,
+        "titulo": "Influencers en el Festival de Cine de Málaga: \"preocúpate de dónde vas\"",
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "lun 18/01 19:00",
+        "url": "https://youtu.be/oqB-6gWdSwQ"
+      },
+      {
+        "n": 7,
+        "titulo": "Educar sin manual: lo que aprendí de mi hijo",
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mar 19/01 19:00",
+        "url": "https://youtu.be/iZR7NKAQOAk"
+      },
+      {
+        "n": 8,
+        "titulo": "¿Contratan actores por sus seguidores?",
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mié 20/01 19:00",
+        "url": "https://youtu.be/VvPmGUmTgTs"
+      },
+      {
+        "n": 9,
+        "titulo": "Me llamaron para imitar sin ser imitadora",
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "jue 21/01 19:00",
+        "url": "https://youtu.be/C5_DeIEKhQE"
+      },
+      {
+        "n": 10,
+        "titulo": "El director que te hacía cambiar... y volver a lo tuyo",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 11,
+        "titulo": "El síndrome del impostor de una actriz con 60 años",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 12,
+        "titulo": "\"La gente tiene la piel muy fina\": el humor hoy",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 13,
+        "titulo": "Cómo Vaya Semanita hizo reír a un país dividido",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 14,
+        "titulo": "¿Era mejor la música de antes que la de ahora?",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 15,
+        "titulo": "Cuando fuimos a Eurovisión el año del Chiquilicuatre",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 16,
+        "titulo": "Estrenaron su disco y una semana después, el COVID",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 17,
+        "titulo": "Una semana para Eurovisión y vestida de payaso",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 18,
+        "titulo": "\"Quiero abandonar todos los días de mi vida\"",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 19,
+        "titulo": "La música es un animal que te consume",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 20,
+        "titulo": "¿Artistas de IA en 20 años? Nadie sabrá qué es real",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 21,
+        "titulo": "La suerte no existe: preparación y oportunidad",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 22,
+        "titulo": "Tu videoclip cuesta mil horas y lo ven 20 personas",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 23,
+        "titulo": "Rompamos el edadismo: Springsteen sí, Madonna ¿no?",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 24,
+        "titulo": "La industria te exprime como a las vacas",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 25,
+        "titulo": "¿Artistas o productos? Sin producción no suenan",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 26,
+        "titulo": "Ojalá tener otro trabajo: la cara B de vivir de la música",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 27,
+        "titulo": "Periodistas. ¿Morirá el oficio?",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 28,
+        "titulo": "¿Son de fiar los periodistas? Responde la calle",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 29,
+        "titulo": "Cuando todos veíamos lo mismo a la vez",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 30,
+        "titulo": "Una dana, TikTok y la campaña de desinformación",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 31,
+        "titulo": "La losa de la audiencia: me juego el puesto cada día",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 32,
+        "titulo": "¿Estudiar periodismo? Dos periodistas dicen que no",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 33,
+        "titulo": "Ahora todo el mundo opina... con altavoz",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 34,
+        "titulo": "TikTok no es un medio de comunicación",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 35,
+        "titulo": "El periodista que no deja hablar al entrevistado",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 36,
+        "titulo": "\"Ya no se puede decir nada\", dicen diciéndolo",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 37,
+        "titulo": "Una red social no es un medio de comunicación",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 38,
+        "titulo": "\"No te creas nada\": ¿quién gana con eso?",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 39,
+        "titulo": "\"Nos ocultan información\": no es verdad",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 40,
+        "titulo": "¿Viajar por trabajo es un sueño?",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 41,
+        "titulo": "¿Quién paga los viajes de los influencers?",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 42,
+        "titulo": "Viajar para trabajar es 24 horas: lo que no se ve",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 43,
+        "titulo": "La foto con tiburones en Maldivas esconde algo feo",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 44,
+        "titulo": "Fontana di Trevi: pensé que moríamos todos",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 45,
+        "titulo": "Lo que México y Bali enseñan sobre la muerte",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 46,
+        "titulo": "A veces no quiero ir de viaje: la cara B",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 47,
+        "titulo": "Una pareja gay en Dubai: lo que nos dijeron en el hotel",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 48,
+        "titulo": "Lo que pasa en el aeropuerto de México con un dron",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 49,
+        "titulo": "Ver animales es un privilegio, no un derecho",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 50,
+        "titulo": "50 segundos de vídeo, 3 semanas de trabajo",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 51,
+        "titulo": "El 10% que mueve el 16% del turismo",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      },
+      {
+        "n": 52,
+        "titulo": "Aterrizamos en Las Vegas tras el tiroteo",
+        "estado": "Aún no subido",
+        "nivel": "aviso",
+        "cuando": "",
+        "url": ""
+      }
+    ],
+    "capitulos": [
+      {
+        "titulo": "Maribel Salas habla de actuar, redes sociales e IA",
+        "estado": "Programado",
+        "cuando": "jue 14/01 18:00",
+        "nivel": "ok",
+        "url": "https://youtu.be/zX6TClrqKE4"
+      }
+    ]
+  },
+  "comprobado": "18/12/2026 02:25"
+}
