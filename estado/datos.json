@@ -1,8 +1,6 @@
 {
-  "generado": "18/12/2026 13:57",
-  "errores": [
-    "Límite de YouTube: Address unavailable: https://api.github.com/repos/podcastelestudiodealain-hub/reels-instagram/contents/estado-youtube.json"
-  ],
+  "generado": "18/12/2026 14:27",
+  "errores": [],
   "instagram": {
     "semaforo": "verde",
     "resumen": "0 publicados · 49 programados",
@@ -999,7 +997,22 @@
         "nivel": "ok",
         "url": "https://youtu.be/zX6TClrqKE4"
       }
-    ]
+    ],
+    "limite": {
+      "subidas24": 10,
+      "tope": 10,
+      "medido": "vie 18/12 13:55",
+      "porcentaje": 100,
+      "pendientes": 46,
+      "topado": true,
+      "tipo": "canal",
+      "google": "uploadLimitExceeded The user has exceeded the number of videos they may upload.",
+      "proximaPasada": "vie 18/12 16:55",
+      "actualizado": "vie 18/12 13:55",
+      "aviso": "",
+      "relanzado": "vie 18/12 11:48",
+      "libera": "vie 18/12 22:27"
+    }
   },
-  "comprobado": "18/12/2026 13:58"
+  "comprobado": "18/12/2026 14:27"
 }
