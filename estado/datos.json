@@ -1,5 +1,5 @@
 {
-  "generado": "18/12/2026 11:11",
+  "generado": "18/12/2026 11:52",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -477,6 +477,24 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "18/12 11:48",
+        "tipo": "manual",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50279396877"
+      },
+      {
+        "cuando": "18/12 11:23",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50275434612"
+      },
+      {
+        "cuando": "18/12 11:20",
+        "tipo": "manual",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50275021291"
+      },
+      {
         "cuando": "18/12 10:51",
         "tipo": "manual",
         "resultado": "ok",
@@ -547,24 +565,6 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50208821716"
-      },
-      {
-        "cuando": "18/12 03:01",
-        "tipo": "manual",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50205999018"
-      },
-      {
-        "cuando": "18/12 02:57",
-        "tipo": "manual",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50205422021"
-      },
-      {
-        "cuando": "18/12 02:52",
-        "tipo": "manual",
-        "resultado": "failure",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50204811496"
       }
     ]
   },
@@ -997,7 +997,21 @@
         "nivel": "ok",
         "url": "https://youtu.be/zX6TClrqKE4"
       }
-    ]
+    ],
+    "limite": {
+      "subidas24": 10,
+      "tope": 10,
+      "medido": "vie 18/12 11:48",
+      "porcentaje": 100,
+      "pendientes": 46,
+      "topado": true,
+      "tipo": "canal",
+      "google": "uploadLimitExceeded The user has exceeded the number of videos they may upload.",
+      "proximaPasada": "vie 18/12 14:48",
+      "actualizado": "vie 18/12 11:48",
+      "relanzado": "vie 18/12 11:48",
+      "libera": "vie 18/12 22:27"
+    }
   },
-  "comprobado": "18/12/2026 11:11"
+  "comprobado": "18/12/2026 11:52"
 }
