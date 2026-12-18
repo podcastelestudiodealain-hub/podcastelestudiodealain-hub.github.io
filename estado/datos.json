@@ -1,6 +1,8 @@
 {
-  "generado": "18/12/2026 12:26",
-  "errores": [],
+  "generado": "18/12/2026 13:57",
+  "errores": [
+    "Límite de YouTube: Address unavailable: https://api.github.com/repos/podcastelestudiodealain-hub/reels-instagram/contents/estado-youtube.json"
+  ],
   "instagram": {
     "semaforo": "verde",
     "resumen": "0 publicados · 49 programados",
@@ -477,6 +479,18 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "18/12 13:55",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50299650277"
+      },
+      {
+        "cuando": "18/12 13:16",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50293345483"
+      },
+      {
         "cuando": "18/12 12:17",
         "tipo": "automática",
         "resultado": "ok",
@@ -553,18 +567,6 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50224645907"
-      },
-      {
-        "cuando": "18/12 04:49",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50220043257"
-      },
-      {
-        "cuando": "18/12 04:23",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50216725210"
       }
     ]
   },
@@ -997,21 +999,7 @@
         "nivel": "ok",
         "url": "https://youtu.be/zX6TClrqKE4"
       }
-    ],
-    "limite": {
-      "subidas24": 10,
-      "tope": 10,
-      "medido": "vie 18/12 11:48",
-      "porcentaje": 100,
-      "pendientes": 46,
-      "topado": true,
-      "tipo": "canal",
-      "google": "uploadLimitExceeded The user has exceeded the number of videos they may upload.",
-      "proximaPasada": "vie 18/12 14:48",
-      "actualizado": "vie 18/12 11:48",
-      "relanzado": "vie 18/12 11:48",
-      "libera": "vie 18/12 22:27"
-    }
+    ]
   },
-  "comprobado": "18/12/2026 12:26"
+  "comprobado": "18/12/2026 13:58"
 }
