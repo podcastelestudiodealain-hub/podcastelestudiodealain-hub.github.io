@@ -1,5 +1,5 @@
 {
-  "generado": "18/12/2026 22:29",
+  "generado": "18/12/2026 23:02",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -477,6 +477,24 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "18/12 23:00",
+        "tipo": "manual",
+        "resultado": "en curso",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50397241450"
+      },
+      {
+        "cuando": "18/12 22:40",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50394067656"
+      },
+      {
+        "cuando": "18/12 22:32",
+        "tipo": "manual",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50392830102"
+      },
+      {
         "cuando": "18/12 22:14",
         "tipo": "automática",
         "resultado": "ok",
@@ -547,30 +565,12 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50353939450"
-      },
-      {
-        "cuando": "18/12 18:42",
-        "tipo": "manual",
-        "resultado": "failure",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50352377403"
-      },
-      {
-        "cuando": "18/12 18:31",
-        "tipo": "manual",
-        "resultado": "failure",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50350375204"
-      },
-      {
-        "cuando": "18/12 18:20",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50348266070"
       }
     ]
   },
   "youtube": {
     "semaforo": "ambar",
-    "resumen": "9 de 52 Shorts subidos · 43 por subir (la app los sube poco a poco) · 1 capítulos completos",
+    "resumen": "18 de 52 Shorts subidos · 34 por subir (la app los sube poco a poco) · 1 capítulos completos",
     "filas": [
       {
         "n": 1,
@@ -647,74 +647,74 @@
       {
         "n": 10,
         "titulo": "El director que te hacía cambiar... y volver a lo tuyo",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "vie 22/01 19:00",
+        "url": "https://youtu.be/1kAjy92VN8E"
       },
       {
         "n": 11,
         "titulo": "El síndrome del impostor de una actriz con 60 años",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "sáb 23/01 19:00",
+        "url": "https://youtu.be/chqxhTsC5D4"
       },
       {
         "n": 12,
         "titulo": "\"La gente tiene la piel muy fina\": el humor hoy",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "dom 24/01 19:00",
+        "url": "https://youtu.be/n5lwvtXUrBg"
       },
       {
         "n": 13,
         "titulo": "Cómo Vaya Semanita hizo reír a un país dividido",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "lun 25/01 19:00",
+        "url": "https://youtu.be/WsdNSyyOd5c"
       },
       {
         "n": 14,
         "titulo": "¿Era mejor la música de antes que la de ahora?",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mié 27/01 19:00",
+        "url": "https://youtu.be/XjteyKoJPJ8"
       },
       {
         "n": 15,
         "titulo": "Cuando fuimos a Eurovisión el año del Chiquilicuatre",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "jue 28/01 19:00",
+        "url": "https://youtu.be/PmhsHeVeW7g"
       },
       {
         "n": 16,
         "titulo": "Estrenaron su disco y una semana después, el COVID",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "vie 29/01 19:00",
+        "url": "https://youtu.be/rbjBj7LyV_k"
       },
       {
         "n": 17,
         "titulo": "Una semana para Eurovisión y vestida de payaso",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "sáb 30/01 19:00",
+        "url": "https://youtu.be/z5XqeihmmHM"
       },
       {
         "n": 18,
         "titulo": "\"Quiero abandonar todos los días de mi vida\"",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "dom 31/01 19:00",
+        "url": "https://youtu.be/hth5XdlKPf8"
       },
       {
         "n": 19,
@@ -999,21 +999,20 @@
       }
     ],
     "limite": {
-      "subidas24": 8,
+      "subidas24": 10,
       "tope": 10,
-      "medido": "vie 18/12 19:51",
-      "porcentaje": 80,
-      "pendientes": 46,
+      "medido": "vie 18/12 22:44",
+      "porcentaje": 100,
+      "pendientes": 41,
       "topado": true,
       "tipo": "canal",
       "google": "uploadLimitExceeded The user has exceeded the number of videos they may upload.",
-      "proximaPasada": "vie 18/12 22:51",
-      "actualizado": "vie 18/12 19:51",
+      "proximaPasada": "sáb 19/12 01:40",
+      "actualizado": "vie 18/12 22:44",
       "aviso": "",
       "relanzado": "vie 18/12 11:48",
-      "libera": "vie 18/12 22:33",
-      "probableHueco": 2
+      "libera": "sáb 19/12 22:40"
     }
   },
-  "comprobado": "18/12/2026 22:29"
+  "comprobado": "18/12/2026 23:02"
 }
