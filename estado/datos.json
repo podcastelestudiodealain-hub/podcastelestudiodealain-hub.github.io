@@ -1,5 +1,5 @@
 {
-  "generado": "18/12/2026 03:08",
+  "generado": "18/12/2026 03:52",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -476,6 +476,12 @@
       }
     ],
     "ejecuciones": [
+      {
+        "cuando": "18/12 03:22",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50208821716"
+      },
       {
         "cuando": "18/12 03:01",
         "tipo": "manual",
@@ -987,5 +993,5 @@
       }
     ]
   },
-  "comprobado": "18/12/2026 03:08"
+  "comprobado": "18/12/2026 03:52"
 }
