@@ -1,5 +1,5 @@
 {
-  "generado": "19/12/2026 13:26",
+  "generado": "19/12/2026 14:15",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -477,6 +477,12 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "19/12 13:48",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50489305366"
+      },
+      {
         "cuando": "19/12 13:08",
         "tipo": "automática",
         "resultado": "ok",
@@ -559,12 +565,6 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50431122115"
-      },
-      {
-        "cuando": "19/12 02:37",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50426446839"
       }
     ]
   },
@@ -1008,18 +1008,18 @@
     "limite": {
       "subidas24": 10,
       "tope": 10,
-      "medido": "sáb 19/12 10:41",
+      "medido": "sáb 19/12 13:48",
       "porcentaje": 100,
       "pendientes": 36,
       "topado": true,
       "tipo": "canal",
       "google": "uploadLimitExceeded The user has exceeded the number of videos they may upload.",
-      "proximaPasada": "sáb 19/12 13:41",
-      "actualizado": "sáb 19/12 10:41",
+      "proximaPasada": "sáb 19/12 16:48",
+      "actualizado": "sáb 19/12 13:48",
       "aviso": "",
       "relanzado": "vie 18/12 11:48",
       "libera": "sáb 19/12 22:40"
     }
   },
-  "comprobado": "19/12/2026 13:26"
+  "comprobado": "19/12/2026 14:15"
 }
