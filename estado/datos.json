@@ -1,5 +1,5 @@
 {
-  "generado": "19/12/2026 16:56",
+  "generado": "19/12/2026 17:25",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -477,6 +477,18 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "19/12 17:23",
+        "tipo": "manual",
+        "resultado": "en curso",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50510676660"
+      },
+      {
+        "cuando": "19/12 17:09",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50509201849"
+      },
+      {
         "cuando": "19/12 16:37",
         "tipo": "automática",
         "resultado": "ok",
@@ -553,24 +565,12 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50456703846"
-      },
-      {
-        "cuando": "19/12 07:11",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50452872807"
-      },
-      {
-        "cuando": "19/12 06:13",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50447616355"
       }
     ]
   },
   "youtube": {
     "semaforo": "ambar",
-    "resumen": "18 de 52 Shorts subidos · 34 por subir (la app los sube poco a poco) · 2 capítulos completos",
+    "resumen": "27 de 52 Shorts subidos · 25 por subir (la app los sube poco a poco) · 2 capítulos completos",
     "filas": [
       {
         "n": 1,
@@ -719,74 +719,74 @@
       {
         "n": 19,
         "titulo": "La música es un animal que te consume",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "lun 01/02 19:00",
+        "url": "https://youtu.be/Df0DZwOH33g"
       },
       {
         "n": 20,
         "titulo": "¿Artistas de IA en 20 años? Nadie sabrá qué es real",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mar 02/02 19:00",
+        "url": "https://youtu.be/HRivMocmgTE"
       },
       {
         "n": 21,
         "titulo": "La suerte no existe: preparación y oportunidad",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mié 03/02 19:00",
+        "url": "https://youtu.be/Q2AlMMjMjUM"
       },
       {
         "n": 22,
         "titulo": "Tu videoclip cuesta mil horas y lo ven 20 personas",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "jue 04/02 19:00",
+        "url": "https://youtu.be/k1ZNh25hQlY"
       },
       {
         "n": 23,
         "titulo": "Rompamos el edadismo: Springsteen sí, Madonna ¿no?",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "vie 05/02 19:00",
+        "url": "https://youtu.be/4dVPATZg75A"
       },
       {
         "n": 24,
         "titulo": "La industria te exprime como a las vacas",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "sáb 06/02 19:00",
+        "url": "https://youtu.be/mdSkLtAQEuM"
       },
       {
         "n": 25,
         "titulo": "¿Artistas o productos? Sin producción no suenan",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "dom 07/02 19:00",
+        "url": "https://youtu.be/ceh4IRH1oiA"
       },
       {
         "n": 26,
         "titulo": "Ojalá tener otro trabajo: la cara B de vivir de la música",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "lun 08/02 19:00",
+        "url": "https://youtu.be/VR6xpzsqKMU"
       },
       {
         "n": 27,
         "titulo": "Periodistas. ¿Morirá el oficio?",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mié 10/02 19:00",
+        "url": "https://youtu.be/vVAZWh_8KaM"
       },
       {
         "n": 28,
@@ -1006,20 +1006,19 @@
       }
     ],
     "limite": {
-      "subidas24": 10,
+      "subidas24": 20,
       "tope": 10,
       "medido": "sáb 19/12 16:37",
       "porcentaje": 100,
-      "pendientes": 36,
-      "topado": true,
-      "tipo": "canal",
-      "google": "uploadLimitExceeded The user has exceeded the number of videos they may upload.",
-      "proximaPasada": "sáb 19/12 19:37",
-      "actualizado": "sáb 19/12 16:37",
+      "pendientes": 27,
+      "topado": false,
+      "tipo": "",
+      "google": "",
+      "proximaPasada": "",
+      "actualizado": "sáb 19/12 17:24",
       "aviso": "",
-      "relanzado": "vie 18/12 11:48",
-      "libera": "sáb 19/12 22:40"
+      "relanzado": "sáb 19/12 17:23"
     }
   },
-  "comprobado": "19/12/2026 16:56"
+  "comprobado": "19/12/2026 17:25"
 }
