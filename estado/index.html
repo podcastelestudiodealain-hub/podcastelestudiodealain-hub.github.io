@@ -66,6 +66,9 @@
   .lim button { width:100%; margin-top:12px; border:0; background:var(--info); color:#fff; font:inherit; font-weight:650; padding:12px; border-radius:13px; cursor:pointer; }
   .lim button:disabled { opacity:.55; }
   .lim .res { margin-top:9px; font-size:13px; }
+  .prog { margin-top:12px; padding:11px 12px; border-radius:13px; background:var(--fondo); }
+  .prog .barra { margin:8px 0 4px; } .prog .barra i { background:var(--info); transition:width .6s; }
+  .prog .t { font-weight:650; font-size:13.5px; } .prog p { margin:3px 0 0; }
   .lim input { width:100%; margin-top:8px; padding:10px; border-radius:10px; border:1px solid var(--linea); background:var(--fondo); color:var(--tinta); font:14px ui-monospace,monospace; }
 </style>
 </head>
@@ -124,6 +127,41 @@ function pintar(d){
   var aplica=function(){ document.querySelectorAll('.igf.pub').forEach(function(x){x.style.display=chk.checked?'none':'';}); };
   chk.onchange=aplica; aplica();
   document.getElementById('relanzar').onclick=relanzar;
+  if(PROG.ult) pintaProg(PROG.ult);
+}
+// ---- Progreso en directo de las subidas (lo manda el subidor de GitHub al Apps Script; se lee por JSONP)
+var PROG={timer:null, hasta:0, ult:null};
+function leerProg(){
+  var s=document.createElement('script'), cb='__prog'+Date.now();
+  window[cb]=function(d){ delete window[cb]; s.remove(); recibeProg(d||{}); };
+  s.onerror=function(){ delete window[cb]; s.remove(); };
+  s.src=API+'?f=progreso&cb='+cb+'&t='+Date.now();
+  document.head.appendChild(s);
+}
+function recibeProg(d){
+  var vivo = d.activo && d.cuando && (Date.now()/1000 - d.cuando) < 600;
+  var antes = PROG.ult && PROG.ult.activo;
+  if(vivo || (d.cuando && (Date.now()/1000 - d.cuando) < 1800)) { PROG.ult=d; pintaProg(d); }
+  if(vivo) PROG.hasta=Math.max(PROG.hasta, Date.now()+120000);
+  if(antes && !d.activo) setTimeout(cargar, 30000);   // al terminar, recargar el resto de la web
+  if(Date.now()<PROG.hasta){ clearTimeout(PROG.timer); PROG.timer=setTimeout(leerProg, 4000); }
+}
+function seguirProg(min){ PROG.hasta=Date.now()+min*60000; clearTimeout(PROG.timer); leerProg(); }
+function pintaProg(d){
+  var el=document.getElementById('prog'); if(!el) return;
+  var total=d.total||0, hechos=d.hechos||0, frac=d.total_bytes? Math.min(1,(d.bytes||0)/d.total_bytes):0;
+  var h='', pc;
+  if(d.activo){
+    pc = total ? Math.round(100*(hechos + (d.estado==='subiendo'?frac:0))/total) : 0;
+    h+='<div class="t">⏫ Subiendo a YouTube · '+pc+' %</div><div class="barra"><i style="width:'+Math.max(2,pc)+'%"></i></div>';
+    h+='<p>'+hechos+' de '+total+' vídeos subidos'+(d.n?' · ahora #'+esc(d.n)+' «'+esc(d.titulo)+'» '+Math.round(100*frac)+' %':' · preparando…')+'</p>';
+  } else {
+    var hora=d.cuando? new Date(d.cuando*1000).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'}):'';
+    h+='<div class="t">'+(d.estado==='limite'?'⛔ Parado por el límite de YouTube':'✅ Subida terminada')+' · '+hora+'</div>';
+    h+='<p>'+hechos+' de '+total+' vídeos subidos en esta pasada'+(d.mensaje?' · '+esc(d.mensaje.replace(/^.*Google dice:\s*/,'')):'')+'</p>';
+  }
+  if(d.run) h+='<p><a href="'+esc(d.run)+'">Ver en GitHub ›</a></p>';
+  el.innerHTML=h; el.hidden=false;
 }
 // ---- Límite de YouTube y botón «Relanzar subidas»
 var API='https://script.google.com/macros/s/AKfycbwEVOaVp1PNuhA16a7rcuoYxGzQUwneviXqHzWPCb_-6smBEomsByRdYg2DuPieQpiM/exec';
@@ -134,11 +172,12 @@ function tarjetaLimite(L){
   var h='', c='verde';
   if(L){
     if(L.topado) c='rojo'; else if(L.porcentaje!=null && L.porcentaje>=80) c='ambar';
-    var pc = L.porcentaje!=null ? L.porcentaje+' %' : (L.topado?'Topado':'—');
+    var pc = L.porcentaje!=null ? L.porcentaje+' %' : (L.topado?'Topado':(L.superado?'Sin tope':'—'));
     h+='<div class="cab"><span>Límite de subidas de YouTube</span><span class="pc">'+esc(pc)+'</span></div>';
     if(L.porcentaje!=null) h+='<div class="barra"><i style="width:'+Math.max(3,L.porcentaje)+'%"></i></div>';
     h+='<p><b>'+L.subidas24+'</b> vídeo'+(L.subidas24===1?'':'s')+' subido'+(L.subidas24===1?'':'s')+' al canal en las últimas 24 h'+
-       (L.tope?' · tope medido: <b>'+L.tope+'</b> ('+esc(L.medido)+')':' · YouTube no dice el tope: lo mediré la primera vez que salte')+'</p>';
+       (L.superado?' · el tope que medí ('+L.tope+') ya no vale: YouTube te deja subir más. Lo vuelvo a medir la próxima vez que salte':
+       (L.tope?' · tope medido: <b>'+L.tope+'</b> ('+esc(L.medido)+')':' · YouTube no dice el tope: lo mediré la primera vez que salte'))+'</p>';
     if(L.topado){
       h+='<p>⛔ <b>'+(L.tipo==='cuota'?'Cuota diaria de la API agotada':'YouTube ha dicho «límite de subidas del canal»')+'</b>'+
          (L.libera?' · se libera hacia el <b>'+esc(L.libera)+'</b>':'')+(L.probableHueco?' · por mis cuentas ya hay hueco para '+L.probableHueco:'')+'</p>';
@@ -151,6 +190,7 @@ function tarjetaLimite(L){
     h+='<div class="cab"><span>Subidas a YouTube</span></div><p>El subidor pasa solo cada 3 horas.</p>';
   }
   var aviso = L&&L.topado&&!L.probableHueco ? 'Relanzar igualmente' : 'Relanzar subidas pendientes';
+  h+='<div class="prog" id="prog" hidden></div>';
   h+='<button id="relanzar" type="button">↻ '+aviso+'</button><div class="res" id="relres"></div>';
   return '<div class="lim '+c+'">'+h+'</div>';
 }
@@ -168,6 +208,7 @@ function relanzar(){
     .then(function(r){ return r.json(); })
     .then(function(r){
       if(r.mensaje==='Clave no válida.'){ try{ localStorage.removeItem('clave'); }catch(e){} }
+      if(r.ok) seguirProg(6);
       res.innerHTML=(r.ok?'✅ ':'⚠️ ')+esc(r.mensaje)+(r.ok?' <a href="#" id="verej">Ver ejecuciones ›</a>':'');
       var v=document.getElementById('verej'); if(v) v.onclick=function(ev){ ev.preventDefault(); document.querySelector('.tabs button[data-s=gh]').click(); };
       b.disabled=false;
@@ -185,6 +226,7 @@ function cargar(){
     .catch(function(e){ document.getElementById('app').innerHTML='<div class="err">No se pudo cargar: '+esc(e.message)+'. Vuelve a probar en unos minutos.</div>'; });
 }
 cargar();
+leerProg();
 
 (function(){
   var VAPID='BPmlRCWDeYVU-4i6HMLrwSgbjKe02mGPRm6co7TMcQLYvLCch7Qe-JuaiQ6AK7HVXJYFftffH8stg0BPvS-8kJY';
@@ -229,7 +271,7 @@ cargar();
     document.getElementById('activar').onclick=activar;
   };
 })();
-document.addEventListener('visibilitychange',function(){ if(!document.hidden && Date.now()-ultima>120000) cargar(); });
+document.addEventListener('visibilitychange',function(){ if(document.hidden) return; leerProg(); if(Date.now()-ultima>120000) cargar(); });
 </script>
 </body>
 </html>
