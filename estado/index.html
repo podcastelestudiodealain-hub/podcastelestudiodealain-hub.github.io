@@ -130,8 +130,13 @@ function pintar(d){
   if(PROG.ult) pintaProg(PROG.ult);
 }
 // ---- Progreso en directo de las subidas (lo manda el subidor de GitHub al Apps Script; se lee por JSONP)
-var PROG={timer:null, hasta:0, ult:null};
-function leerProg(){
+var PROG={timer:null, hasta:0, ult:null, jsonp:false};
+function leerProg(){   // primero fetch sin cookies; si el navegador no deja (Safari a veces), JSONP
+  if(!PROG.jsonp){
+    fetch(API+'?f=progreso&t='+Date.now(),{credentials:'omit',cache:'no-store'}).then(function(r){ return r.json(); })
+      .then(recibeProg, function(){ PROG.jsonp=true; leerProg(); });
+    return;
+  }
   var s=document.createElement('script'), cb='__prog'+Date.now();
   window[cb]=function(d){ delete window[cb]; s.remove(); recibeProg(d||{}); };
   s.onerror=function(){ delete window[cb]; s.remove(); };
