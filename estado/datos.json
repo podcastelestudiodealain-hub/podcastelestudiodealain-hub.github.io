@@ -1,5 +1,5 @@
 {
-  "generado": "19/12/2026 07:34",
+  "generado": "19/12/2026 08:30",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -477,6 +477,18 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "19/12 08:29",
+        "tipo": "automática",
+        "resultado": "en curso",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50460058223"
+      },
+      {
+        "cuando": "19/12 07:52",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50456703846"
+      },
+      {
         "cuando": "19/12 07:11",
         "tipo": "automática",
         "resultado": "ok",
@@ -553,18 +565,6 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50394067656"
-      },
-      {
-        "cuando": "18/12 22:32",
-        "tipo": "manual",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50392830102"
-      },
-      {
-        "cuando": "18/12 22:14",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50389707831"
       }
     ]
   },
@@ -1008,18 +1008,18 @@
     "limite": {
       "subidas24": 10,
       "tope": 10,
-      "medido": "sáb 19/12 04:44",
+      "medido": "sáb 19/12 07:52",
       "porcentaje": 100,
       "pendientes": 36,
       "topado": true,
       "tipo": "canal",
       "google": "uploadLimitExceeded The user has exceeded the number of videos they may upload.",
-      "proximaPasada": "sáb 19/12 07:44",
-      "actualizado": "sáb 19/12 04:44",
+      "proximaPasada": "sáb 19/12 10:52",
+      "actualizado": "sáb 19/12 07:52",
       "aviso": "",
       "relanzado": "vie 18/12 11:48",
       "libera": "sáb 19/12 22:40"
     }
   },
-  "comprobado": "19/12/2026 07:34"
+  "comprobado": "19/12/2026 08:30"
 }
