@@ -1,5 +1,5 @@
 {
-  "generado": "19/12/2026 17:25",
+  "generado": "19/12/2026 17:59",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -477,9 +477,15 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "19/12 17:38",
+        "tipo": "manual",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50512206289"
+      },
+      {
         "cuando": "19/12 17:23",
         "tipo": "manual",
-        "resultado": "en curso",
+        "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50510676660"
       },
       {
@@ -559,18 +565,12 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50460058223"
-      },
-      {
-        "cuando": "19/12 07:52",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50456703846"
       }
     ]
   },
   "youtube": {
     "semaforo": "ambar",
-    "resumen": "27 de 52 Shorts subidos · 25 por subir (la app los sube poco a poco) · 2 capítulos completos",
+    "resumen": "41 de 52 Shorts subidos · 11 por subir (la app los sube poco a poco) · 4 capítulos completos",
     "filas": [
       {
         "n": 1,
@@ -791,114 +791,114 @@
       {
         "n": 28,
         "titulo": "¿Son de fiar los periodistas? Responde la calle",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "jue 11/02 19:00",
+        "url": "https://youtu.be/FMEflbCYz0E"
       },
       {
         "n": 29,
         "titulo": "Cuando todos veíamos lo mismo a la vez",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "vie 12/02 19:00",
+        "url": "https://youtu.be/OVJ5W-H8ut4"
       },
       {
         "n": 30,
         "titulo": "Una dana, TikTok y la campaña de desinformación",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "sáb 13/02 19:00",
+        "url": "https://youtu.be/it-QgNX4Ue0"
       },
       {
         "n": 31,
         "titulo": "La losa de la audiencia: me juego el puesto cada día",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "dom 14/02 19:00",
+        "url": "https://youtu.be/dDs-fxV2g1E"
       },
       {
         "n": 32,
         "titulo": "¿Estudiar periodismo? Dos periodistas dicen que no",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "lun 15/02 19:00",
+        "url": "https://youtu.be/buq5x4cMwJA"
       },
       {
         "n": 33,
         "titulo": "Ahora todo el mundo opina... con altavoz",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mar 16/02 19:00",
+        "url": "https://youtu.be/saEpeQjSd6s"
       },
       {
         "n": 34,
         "titulo": "TikTok no es un medio de comunicación",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mié 17/02 19:00",
+        "url": "https://youtu.be/o9Ye4u0HLkE"
       },
       {
         "n": 35,
         "titulo": "El periodista que no deja hablar al entrevistado",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "jue 18/02 19:00",
+        "url": "https://youtu.be/oEN8OACHICo"
       },
       {
         "n": 36,
         "titulo": "\"Ya no se puede decir nada\", dicen diciéndolo",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "vie 19/02 19:00",
+        "url": "https://youtu.be/qhTLqwmiGz4"
       },
       {
         "n": 37,
         "titulo": "Una red social no es un medio de comunicación",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "sáb 20/02 19:00",
+        "url": "https://youtu.be/ta_H_N2M1YQ"
       },
       {
         "n": 38,
         "titulo": "\"No te creas nada\": ¿quién gana con eso?",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "dom 21/02 19:00",
+        "url": "https://youtu.be/ufw9wmnYXjQ"
       },
       {
         "n": 39,
         "titulo": "\"Nos ocultan información\": no es verdad",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "lun 22/02 19:00",
+        "url": "https://youtu.be/nZoNXJEm1cI"
       },
       {
         "n": 40,
         "titulo": "¿Viajar por trabajo es un sueño?",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mié 24/02 19:00",
+        "url": "https://youtu.be/MQuMvbOnLL0"
       },
       {
         "n": 41,
         "titulo": "¿Quién paga los viajes de los influencers?",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "jue 25/02 19:00",
+        "url": "https://youtu.be/dFsi352dskw"
       },
       {
         "n": 42,
@@ -1003,22 +1003,36 @@
         "cuando": "jue 28/01 18:00",
         "nivel": "ok",
         "url": "https://youtu.be/iOc9Z5d9cOg"
+      },
+      {
+        "titulo": "¿Se puede confiar en los periodistas? Dos profesionales responden",
+        "estado": "Programado",
+        "cuando": "jue 11/02 18:00",
+        "nivel": "ok",
+        "url": "https://youtu.be/tw0yJRQDuWc"
+      },
+      {
+        "titulo": "Dos Truchas: vivir de viajar y contarlo en Instagram",
+        "estado": "Programado",
+        "cuando": "jue 25/02 18:00",
+        "nivel": "ok",
+        "url": "https://youtu.be/sGI5OxYM-E0"
       }
     ],
     "limite": {
-      "subidas24": 20,
+      "subidas24": 37,
       "tope": 10,
       "medido": "sáb 19/12 16:37",
       "porcentaje": 100,
-      "pendientes": 27,
+      "pendientes": 12,
       "topado": false,
       "tipo": "",
       "google": "",
       "proximaPasada": "",
-      "actualizado": "sáb 19/12 17:24",
+      "actualizado": "sáb 19/12 17:45",
       "aviso": "",
-      "relanzado": "sáb 19/12 17:23"
+      "relanzado": "sáb 19/12 17:38"
     }
   },
-  "comprobado": "19/12/2026 17:25"
+  "comprobado": "19/12/2026 17:59"
 }
