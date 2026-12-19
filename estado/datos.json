@@ -1,5 +1,5 @@
 {
-  "generado": "19/12/2026 02:00",
+  "generado": "19/12/2026 02:57",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -477,9 +477,15 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "19/12 02:37",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50426446839"
+      },
+      {
         "cuando": "19/12 01:58",
         "tipo": "automática",
-        "resultado": "en curso",
+        "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50421955287"
       },
       {
@@ -559,18 +565,12 @@
         "tipo": "manual",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50362022733"
-      },
-      {
-        "cuando": "18/12 19:19",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50359079409"
       }
     ]
   },
   "youtube": {
     "semaforo": "ambar",
-    "resumen": "18 de 52 Shorts subidos · 34 por subir (la app los sube poco a poco) · 1 capítulos completos",
+    "resumen": "18 de 52 Shorts subidos · 34 por subir (la app los sube poco a poco) · 2 capítulos completos",
     "filas": [
       {
         "n": 1,
@@ -996,23 +996,30 @@
         "cuando": "jue 14/01 18:00",
         "nivel": "ok",
         "url": "https://youtu.be/zX6TClrqKE4"
+      },
+      {
+        "titulo": "¿Era mejor la música de antes? Dos artistas responden",
+        "estado": "Programado",
+        "cuando": "jue 28/01 18:00",
+        "nivel": "ok",
+        "url": "https://youtu.be/iOc9Z5d9cOg"
       }
     ],
     "limite": {
       "subidas24": 10,
       "tope": 10,
-      "medido": "vie 18/12 22:44",
+      "medido": "sáb 19/12 02:01",
       "porcentaje": 100,
-      "pendientes": 41,
+      "pendientes": 36,
       "topado": true,
       "tipo": "canal",
       "google": "uploadLimitExceeded The user has exceeded the number of videos they may upload.",
-      "proximaPasada": "sáb 19/12 01:40",
-      "actualizado": "vie 18/12 22:44",
+      "proximaPasada": "sáb 19/12 04:58",
+      "actualizado": "sáb 19/12 02:01",
       "aviso": "",
       "relanzado": "vie 18/12 11:48",
       "libera": "sáb 19/12 22:40"
     }
   },
-  "comprobado": "19/12/2026 02:00"
+  "comprobado": "19/12/2026 02:57"
 }
