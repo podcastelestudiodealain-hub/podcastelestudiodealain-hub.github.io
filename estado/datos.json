@@ -1,5 +1,5 @@
 {
-  "generado": "19/12/2026 19:21",
+  "generado": "19/12/2026 20:07",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -477,6 +477,18 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "19/12 19:59",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50526921006"
+      },
+      {
+        "cuando": "19/12 19:42",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50525205541"
+      },
+      {
         "cuando": "19/12 19:11",
         "tipo": "automática",
         "resultado": "ok",
@@ -553,24 +565,12 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50489305366"
-      },
-      {
-        "cuando": "19/12 13:08",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50485522872"
-      },
-      {
-        "cuando": "19/12 12:08",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50479960266"
       }
     ]
   },
   "youtube": {
-    "semaforo": "ambar",
-    "resumen": "41 de 52 Shorts subidos · 11 por subir (la app los sube poco a poco) · 4 capítulos completos",
+    "semaforo": "verde",
+    "resumen": "52 de 52 Shorts subidos · 4 capítulos completos",
     "filas": [
       {
         "n": 1,
@@ -903,90 +903,90 @@
       {
         "n": 42,
         "titulo": "Viajar para trabajar es 24 horas: lo que no se ve",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "vie 26/02 19:00",
+        "url": "https://youtu.be/bqFKdILHFlI"
       },
       {
         "n": 43,
         "titulo": "La foto con tiburones en Maldivas esconde algo feo",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "sáb 27/02 19:00",
+        "url": "https://youtu.be/w_ht1ZLizIo"
       },
       {
         "n": 44,
         "titulo": "Fontana di Trevi: pensé que moríamos todos",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "dom 28/02 19:00",
+        "url": "https://youtu.be/7dFRLrRIAxY"
       },
       {
         "n": 45,
         "titulo": "Lo que México y Bali enseñan sobre la muerte",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "lun 01/03 19:00",
+        "url": "https://youtu.be/NpCtyhMzoGo"
       },
       {
         "n": 46,
         "titulo": "A veces no quiero ir de viaje: la cara B",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mar 02/03 19:00",
+        "url": "https://youtu.be/-rCLlUTm5CE"
       },
       {
         "n": 47,
         "titulo": "Una pareja gay en Dubai: lo que nos dijeron en el hotel",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "mié 03/03 19:00",
+        "url": "https://youtu.be/ZYDvIF3Hg3s"
       },
       {
         "n": 48,
         "titulo": "Lo que pasa en el aeropuerto de México con un dron",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "jue 04/03 19:00",
+        "url": "https://youtu.be/RyjnxvMaG5s"
       },
       {
         "n": 49,
         "titulo": "Ver animales es un privilegio, no un derecho",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "vie 05/03 19:00",
+        "url": "https://youtu.be/n9pY-D2JihI"
       },
       {
         "n": 50,
         "titulo": "50 segundos de vídeo, 3 semanas de trabajo",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "sáb 06/03 19:00",
+        "url": "https://youtu.be/F6MXzrfo3bM"
       },
       {
         "n": 51,
         "titulo": "El 10% que mueve el 16% del turismo",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "dom 07/03 19:00",
+        "url": "https://youtu.be/uEVH89VDyOY"
       },
       {
         "n": 52,
         "titulo": "Aterrizamos en Las Vegas tras el tiroteo",
-        "estado": "Aún no subido",
-        "nivel": "aviso",
-        "cuando": "",
-        "url": ""
+        "estado": "Programado",
+        "nivel": "ok",
+        "cuando": "lun 08/03 19:00",
+        "url": "https://youtu.be/EfrpjFACUMo"
       }
     ],
     "capitulos": [
@@ -1020,19 +1020,19 @@
       }
     ],
     "limite": {
-      "subidas24": 37,
+      "subidas24": 48,
       "tope": 10,
       "medido": "sáb 19/12 16:37",
       "porcentaje": 100,
-      "pendientes": 12,
+      "pendientes": 0,
       "topado": false,
       "tipo": "",
       "google": "",
       "proximaPasada": "",
-      "actualizado": "sáb 19/12 17:45",
+      "actualizado": "sáb 19/12 19:44",
       "aviso": "",
       "relanzado": "sáb 19/12 17:38"
     }
   },
-  "comprobado": "19/12/2026 19:21"
+  "comprobado": "19/12/2026 20:07"
 }
