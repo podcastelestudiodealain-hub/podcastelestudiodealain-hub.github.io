@@ -1,5 +1,5 @@
 {
-  "generado": "20/12/2026 19:22",
+  "generado": "20/12/2026 20:11",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -581,9 +581,27 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "20/12 20:07",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50667458844"
+      },
+      {
+        "cuando": "20/12 19:49",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50665509870"
+      },
+      {
+        "cuando": "20/12 19:31",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50663569857"
+      },
+      {
         "cuando": "20/12 19:22",
         "tipo": "automática",
-        "resultado": "en curso",
+        "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50662617013"
       },
       {
@@ -651,24 +669,6 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50617208876"
-      },
-      {
-        "cuando": "20/12 11:12",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50611861554"
-      },
-      {
-        "cuando": "20/12 10:38",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50608648778"
-      },
-      {
-        "cuando": "20/12 10:13",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/50606245801"
       }
     ]
   },
@@ -1176,20 +1176,19 @@
       }
     ],
     "limite": {
-      "subidas24": 13,
+      "subidas24": 2,
       "tope": 10,
       "medido": "sáb 19/12 16:37",
-      "porcentaje": null,
+      "porcentaje": 20,
       "pendientes": 0,
       "topado": false,
       "tipo": "",
       "google": "",
       "proximaPasada": "",
-      "actualizado": "dom 20/12 16:41",
+      "actualizado": "dom 20/12 19:49",
       "aviso": "",
-      "relanzado": "sáb 19/12 17:38",
-      "superado": true
+      "relanzado": "sáb 19/12 17:38"
     }
   },
-  "comprobado": "20/12/2026 19:22"
+  "comprobado": "20/12/2026 20:11"
 }
