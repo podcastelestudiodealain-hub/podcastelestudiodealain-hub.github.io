@@ -113,6 +113,7 @@ function miniFallo(img){
 function verMas(b){ var d=b.previousElementSibling, a=d.classList.toggle('abierta'); b.textContent=a?'Ver menos':'Ver más'; }
 function fila(f, extra){
   var txt=String(f.texto||'').trim(), src=miniUrl(f), link=f.url||f.enlace||'';
+  if(f.titulo && txt.indexOf(f.titulo)===0) txt=txt.slice(f.titulo.length).trim();   // el texto del Reel empieza repitiendo el título
   var desc = txt ? '<div class="desc">'+esc(txt)+'</div>'+(txt.length>90||txt.split('\n').length>=3?'<button class="vermas" onclick="verMas(this)">Ver más</button>':'') : '';
   var mini = src ? (link?'<a class="mini" href="'+esc(link)+'">':'<span class="mini">')+'<img loading="lazy" alt="" src="'+esc(src)+'" data-yt="'+esc(f.yt||'')+'" onerror="miniFallo(this)">'+(link?'</a>':'</span>') : '';
   return '<div class="fila '+f.nivel+'"><span class="pt"></span><div class="cu"><div class="t">'+(f.n?'#'+f.n+' · ':'')+esc(f.titulo)+'</div>'+
