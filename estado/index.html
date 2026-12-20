@@ -44,6 +44,12 @@
   .fila.ok .pt { background:var(--ok); } .fila.aviso .pt { background:var(--aviso); } .fila.mal .pt { background:var(--mal); }
   .fila .cu { flex:1; min-width:0; }
   .fila .t { font-weight:600; font-size:14.5px; } .fila .m { font-size:12.5px; color:var(--gris); margin-top:2px; }
+  .fila .desc { font-size:13.5px; color:var(--tinta); opacity:.86; margin-top:6px; white-space:pre-line; overflow-wrap:anywhere; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; }
+  .fila .desc.abierta { display:block; -webkit-line-clamp:unset; }
+  .fila .vermas { border:0; background:none; padding:0; margin-top:3px; color:var(--gris); font:inherit; font-size:13px; font-weight:600; cursor:pointer; }
+  .fila .mini { flex:none; width:74px; height:131px; border-radius:10px; overflow:hidden; background:var(--chip); position:relative; display:block; }
+  .fila .mini img { width:100%; height:100%; object-fit:cover; display:block; }
+  .fila .mini::after { content:"▶"; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:28px; height:28px; border-radius:50%; background:rgba(0,0,0,.45); color:#fff; font-size:12px; line-height:28px; text-align:center; }
   .chip { display:inline-block; font-size:11.5px; font-weight:600; padding:2px 8px; border-radius:20px; background:var(--chip); color:var(--gris); margin-top:5px; }
   .ok .chip { background:color-mix(in srgb, var(--ok) 15%, transparent); color:var(--ok); }
   .aviso .chip { background:color-mix(in srgb, var(--aviso) 17%, transparent); color:var(--aviso); }
@@ -93,13 +99,39 @@
 })();
 function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
 function nombreSem(s){ return s==='verde'?'Todo bien':(s==='ambar'?'Revisar':'Problema'); }
+// Miniatura: fotograma del vídeo en Drive (sale aunque aún no esté publicado); si ya no está en Drive, la de YouTube
+// (YouTube solo la enseña cuando el vídeo es público). Si no carga ninguna, se quita el hueco.
+function miniUrl(f){
+  if(f.drive) return 'https://drive.google.com/thumbnail?id='+encodeURIComponent(f.drive)+'&sz=w240';
+  return f.yt ? 'https://i.ytimg.com/vi/'+encodeURIComponent(f.yt)+'/hqdefault.jpg' : '';
+}
+function miniFallo(img){
+  var yt=img.getAttribute('data-yt');
+  if(yt && img.src.indexOf('ytimg')<0){ img.src='https://i.ytimg.com/vi/'+encodeURIComponent(yt)+'/hqdefault.jpg'; return; }
+  img.parentNode.remove();
+}
+function verMas(b){ var d=b.previousElementSibling, a=d.classList.toggle('abierta'); b.textContent=a?'Ver menos':'Ver más'; }
 function fila(f, extra){
+  var txt=String(f.texto||'').trim(), src=miniUrl(f), link=f.url||f.enlace||'';
+  if(f.titulo && txt.indexOf(f.titulo)===0) txt=txt.slice(f.titulo.length).trim();   // el texto del Reel empieza repitiendo el título
+  var desc = txt ? '<div class="desc">'+esc(txt)+'</div>'+(txt.length>90||txt.split('\n').length>=3?'<button class="vermas" onclick="verMas(this)">Ver más</button>':'') : '';
+  var mini = src ? (link?'<a class="mini" href="'+esc(link)+'">':'<span class="mini">')+'<img loading="lazy" alt="" src="'+esc(src)+'" data-yt="'+esc(f.yt||'')+'" onerror="miniFallo(this)">'+(link?'</a>':'</span>') : '';
   return '<div class="fila '+f.nivel+'"><span class="pt"></span><div class="cu"><div class="t">'+(f.n?'#'+f.n+' · ':'')+esc(f.titulo)+'</div>'+
-         '<div class="m">'+esc(f.cuando||'')+(extra||'')+'</div><span class="chip">'+esc(f.estado)+'</span></div></div>';
+         '<div class="m">'+esc(f.cuando||'')+(extra||'')+'</div><span class="chip">'+esc(f.estado)+'</span>'+desc+'</div>'+mini+'</div>';
+}
+function ytId(url){ var m=String(url||'').match(/youtu\.be\/([\w-]+)/); return m?m[1]:''; }
+// Une Instagram y YouTube por número de Short: el Reel usa la miniatura de YouTube si ya no está en Drive, y el Short la de Drive.
+function cruzar(ig, yt){
+  var porN={};
+  (yt.filas||[]).forEach(function(f){ f.yt=ytId(f.url); if(f.estado!=='Publicado') f.yt=''; if(f.n!=null) porN[f.n]=f; });
+  (ig.filas||[]).forEach(function(f){ var y=porN[f.n]; if(!y) return;
+    if(!f.yt) f.yt=y.yt; if(!y.drive) y.drive=f.drive; if(!f.texto) f.texto=y.texto; if(!y.texto) y.texto=f.texto; });
+  (yt.capitulos||[]).forEach(function(f){ f.yt=f.estado==='Publicado'?ytId(f.url):''; });
 }
 function pintar(d){
   document.getElementById('gen').textContent = 'El estudio de Alain · actualizado '+d.generado;
   var ig=d.instagram, yt=d.youtube, h='';
+  cruzar(ig, yt);
   d.errores.forEach(function(e){ h+='<div class="err">'+esc(e)+'</div>'; });
   h+='<div class="semaforos">'+
      '<div class="sem '+ig.semaforo+'"><div class="cab"><span class="luz"></span>Instagram</div><div class="est">'+nombreSem(ig.semaforo)+'</div><p>'+esc(ig.resumen)+'</p>'+(ig.proximo?'<p>Próximo: '+esc(ig.proximo)+'</p>':'')+'</div>'+
