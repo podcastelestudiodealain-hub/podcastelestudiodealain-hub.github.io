@@ -1,5 +1,5 @@
 {
-  "generado": "22/12/2026 23:22",
+  "generado": "22/12/2026 23:57",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -1176,10 +1176,10 @@
       }
     ],
     "limite": {
-      "subidas24": 0,
+      "subidas24": 2,
       "tope": 10,
       "medido": "sáb 19/12 16:37",
-      "porcentaje": 0,
+      "porcentaje": 20,
       "pendientes": 0,
       "topado": false,
       "tipo": "",
@@ -1190,5 +1190,5 @@
       "relanzado": "sáb 19/12 17:38"
     }
   },
-  "comprobado": "22/12/2026 23:22"
+  "comprobado": "22/12/2026 23:57"
 }
