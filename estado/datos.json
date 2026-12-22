@@ -1,5 +1,5 @@
 {
-  "generado": "22/12/2026 23:57",
+  "generado": "23/12/2026 00:28",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -581,6 +581,12 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "23/12 00:14",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/51195190232"
+      },
+      {
         "cuando": "22/12 23:18",
         "tipo": "automática",
         "resultado": "ok",
@@ -663,18 +669,12 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/51101471314"
-      },
-      {
-        "cuando": "22/12 16:27",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/51095864427"
       }
     ]
   },
   "youtube": {
     "semaforo": "verde",
-    "resumen": "52 de 52 Shorts subidos · 4 capítulos completos",
+    "resumen": "52 de 52 Shorts subidos · 7 capítulos completos",
     "filas": [
       {
         "n": 1,
@@ -1148,10 +1148,31 @@
     "capitulos": [
       {
         "titulo": "Maribel Salas habla de actuar, redes sociales e IA",
+        "estado": "Privado sin fecha",
+        "cuando": "jue 17/12 22:27",
+        "nivel": "aviso",
+        "url": "https://youtu.be/zX6TClrqKE4"
+      },
+      {
+        "titulo": "¿Se puede confiar en los periodistas? Dos profesionales responden",
+        "estado": "Privado sin fecha",
+        "cuando": "sáb 19/12 17:25",
+        "nivel": "aviso",
+        "url": "https://youtu.be/tw0yJRQDuWc"
+      },
+      {
+        "titulo": "Dos Truchas: vivir de viajar y contarlo en Instagram",
+        "estado": "Privado sin fecha",
+        "cuando": "sáb 19/12 17:41",
+        "nivel": "aviso",
+        "url": "https://youtu.be/sGI5OxYM-E0"
+      },
+      {
+        "titulo": "Maribel Salas habla de actuar, redes sociales e IA",
         "estado": "Programado",
         "cuando": "jue 14/01 18:00",
         "nivel": "ok",
-        "url": "https://youtu.be/zX6TClrqKE4"
+        "url": "https://youtu.be/s-v9peyZRFE"
       },
       {
         "titulo": "¿Era mejor la música de antes? Dos artistas responden",
@@ -1165,21 +1186,21 @@
         "estado": "Programado",
         "cuando": "jue 11/02 18:00",
         "nivel": "ok",
-        "url": "https://youtu.be/tw0yJRQDuWc"
+        "url": "https://youtu.be/-H2fZCSRpqU"
       },
       {
         "titulo": "Dos Truchas: vivir de viajar y contarlo en Instagram",
         "estado": "Programado",
         "cuando": "jue 25/02 18:00",
         "nivel": "ok",
-        "url": "https://youtu.be/sGI5OxYM-E0"
+        "url": "https://youtu.be/U3tnSIlhQvc"
       }
     ],
     "limite": {
-      "subidas24": 2,
+      "subidas24": 8,
       "tope": 10,
       "medido": "sáb 19/12 16:37",
-      "porcentaje": 20,
+      "porcentaje": 80,
       "pendientes": 0,
       "topado": false,
       "tipo": "",
@@ -1190,5 +1211,5 @@
       "relanzado": "sáb 19/12 17:38"
     }
   },
-  "comprobado": "22/12/2026 23:57"
+  "comprobado": "23/12/2026 00:28"
 }
