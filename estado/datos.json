@@ -1,5 +1,5 @@
 {
-  "generado": "23/12/2026 00:28",
+  "generado": "23/12/2026 00:59",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -674,7 +674,7 @@
   },
   "youtube": {
     "semaforo": "verde",
-    "resumen": "52 de 52 Shorts subidos · 7 capítulos completos",
+    "resumen": "52 de 52 Shorts subidos · 3 capítulos completos",
     "filas": [
       {
         "n": 1,
@@ -808,7 +808,7 @@
         "estado": "Programado",
         "nivel": "ok",
         "cuando": "jue 28/01 19:00",
-        "url": "https://youtu.be/PmhsHeVeW7g",
+        "url": "https://youtu.be/EB-JCRGB5T8",
         "texto": "Revivimos la preselección de 2008, cuando falló el sonido y el año lo marcó Chiquilicuatre. ¡Qué poco lo disfrutamos!  @moutrumpet @alas_glow\n\n#Shorts"
       },
       {
@@ -817,7 +817,7 @@
         "estado": "Programado",
         "nivel": "ok",
         "cuando": "vie 29/01 19:00",
-        "url": "https://youtu.be/rbjBj7LyV_k",
+        "url": "https://youtu.be/gFA5fNLJ3II",
         "texto": "Un año de trabajo, un concurso para tocar en el BBK Live y una pandemia que lo canceló todo.\n\n#Shorts"
       },
       {
@@ -826,7 +826,7 @@
         "estado": "Programado",
         "nivel": "ok",
         "cuando": "sáb 30/01 19:00",
-        "url": "https://youtu.be/z5XqeihmmHM",
+        "url": "https://youtu.be/-3GeFErS_z4",
         "texto": "Grabas una canción por probar y de repente tienes una semana para ir a la tele. Sin baile, sin ropa, sin ser tú.  @moutrumpet @alas_glow\n\n#Shorts"
       },
       {
@@ -835,7 +835,7 @@
         "estado": "Programado",
         "nivel": "ok",
         "cuando": "dom 31/01 19:00",
-        "url": "https://youtu.be/hth5XdlKPf8",
+        "url": "https://youtu.be/WpF-dcasx4w",
         "texto": "Madre, trabajadora y artista: la confesión real de quien hace música sin vivir de ella y aun así no puede parar.\n\n#Shorts"
       },
       {
@@ -1042,7 +1042,7 @@
         "estado": "Programado",
         "nivel": "ok",
         "cuando": "jue 25/02 19:00",
-        "url": "https://youtu.be/dFsi352dskw",
+        "url": "https://youtu.be/IHoig3GkXIM",
         "texto": "Marcas, UGC y destinos: las vías reales para monetizar un viaje y por qué nunca es gratis. @dostruchas\n\n#Shorts"
       },
       {
@@ -1148,27 +1148,6 @@
     "capitulos": [
       {
         "titulo": "Maribel Salas habla de actuar, redes sociales e IA",
-        "estado": "Privado sin fecha",
-        "cuando": "jue 17/12 22:27",
-        "nivel": "aviso",
-        "url": "https://youtu.be/zX6TClrqKE4"
-      },
-      {
-        "titulo": "¿Se puede confiar en los periodistas? Dos profesionales responden",
-        "estado": "Privado sin fecha",
-        "cuando": "sáb 19/12 17:25",
-        "nivel": "aviso",
-        "url": "https://youtu.be/tw0yJRQDuWc"
-      },
-      {
-        "titulo": "Dos Truchas: vivir de viajar y contarlo en Instagram",
-        "estado": "Privado sin fecha",
-        "cuando": "sáb 19/12 17:41",
-        "nivel": "aviso",
-        "url": "https://youtu.be/sGI5OxYM-E0"
-      },
-      {
-        "titulo": "Maribel Salas habla de actuar, redes sociales e IA",
         "estado": "Programado",
         "cuando": "jue 14/01 18:00",
         "nivel": "ok",
@@ -1180,13 +1159,6 @@
         "cuando": "jue 28/01 18:00",
         "nivel": "ok",
         "url": "https://youtu.be/iOc9Z5d9cOg"
-      },
-      {
-        "titulo": "¿Se puede confiar en los periodistas? Dos profesionales responden",
-        "estado": "Programado",
-        "cuando": "jue 11/02 18:00",
-        "nivel": "ok",
-        "url": "https://youtu.be/-H2fZCSRpqU"
       },
       {
         "titulo": "Dos Truchas: vivir de viajar y contarlo en Instagram",
@@ -1211,5 +1183,5 @@
       "relanzado": "sáb 19/12 17:38"
     }
   },
-  "comprobado": "23/12/2026 00:28"
+  "comprobado": "23/12/2026 00:59"
 }
