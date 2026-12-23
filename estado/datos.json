@@ -1,5 +1,5 @@
 {
-  "generado": "23/12/2026 00:59",
+  "generado": "23/12/2026 01:48",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -581,6 +581,12 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "23/12 01:11",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/51205511473"
+      },
+      {
         "cuando": "23/12 00:14",
         "tipo": "automática",
         "resultado": "ok",
@@ -663,18 +669,12 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/51109847542"
-      },
-      {
-        "cuando": "22/12 16:52",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/51101471314"
       }
     ]
   },
   "youtube": {
     "semaforo": "verde",
-    "resumen": "52 de 52 Shorts subidos · 3 capítulos completos",
+    "resumen": "52 de 52 Shorts subidos · 4 capítulos completos",
     "filas": [
       {
         "n": 1,
@@ -1161,6 +1161,13 @@
         "url": "https://youtu.be/iOc9Z5d9cOg"
       },
       {
+        "titulo": "¿Se puede confiar en los periodistas? Dos profesionales responden",
+        "estado": "Programado",
+        "cuando": "jue 11/02 18:00",
+        "nivel": "ok",
+        "url": "https://youtu.be/-H2fZCSRpqU"
+      },
+      {
         "titulo": "Dos Truchas: vivir de viajar y contarlo en Instagram",
         "estado": "Programado",
         "cuando": "jue 25/02 18:00",
@@ -1183,5 +1190,5 @@
       "relanzado": "sáb 19/12 17:38"
     }
   },
-  "comprobado": "23/12/2026 00:59"
+  "comprobado": "23/12/2026 01:48"
 }
