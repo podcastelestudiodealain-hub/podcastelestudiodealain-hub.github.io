@@ -1,5 +1,5 @@
 {
-  "generado": "27/12/2026 04:12",
+  "generado": "27/12/2026 04:58",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -581,6 +581,18 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "27/12 04:52",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52053185193"
+      },
+      {
+        "cuando": "27/12 04:27",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52050566240"
+      },
+      {
         "cuando": "27/12 03:26",
         "tipo": "automática",
         "resultado": "ok",
@@ -657,18 +669,6 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/51988281762"
-      },
-      {
-        "cuando": "26/12 19:07",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/51987391669"
-      },
-      {
-        "cuando": "26/12 18:50",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/51985318665"
       }
     ]
   },
@@ -1185,10 +1185,10 @@
       "tipo": "",
       "google": "",
       "proximaPasada": "",
-      "actualizado": "dom 27/12 02:00",
+      "actualizado": "dom 27/12 04:53",
       "aviso": "",
       "relanzado": "sáb 19/12 17:38"
     }
   },
-  "comprobado": "27/12/2026 04:12"
+  "comprobado": "27/12/2026 04:58"
 }
