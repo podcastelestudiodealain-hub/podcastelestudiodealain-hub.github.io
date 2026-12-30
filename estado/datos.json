@@ -1,5 +1,5 @@
 {
-  "generado": "30/12/2026 19:32",
+  "generado": "30/12/2026 20:31",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -581,6 +581,24 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "30/12 20:31",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52824045664"
+      },
+      {
+        "cuando": "30/12 20:16",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52821550086"
+      },
+      {
+        "cuando": "30/12 19:54",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52817651985"
+      },
+      {
         "cuando": "30/12 19:23",
         "tipo": "automática",
         "resultado": "ok",
@@ -651,24 +669,6 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52748704857"
-      },
-      {
-        "cuando": "30/12 12:22",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52739598507"
-      },
-      {
-        "cuando": "30/12 11:25",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52730519078"
-      },
-      {
-        "cuando": "30/12 10:52",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52725167696"
       }
     ]
   },
@@ -1185,10 +1185,10 @@
       "tipo": "",
       "google": "",
       "proximaPasada": "",
-      "actualizado": "mié 30/12 16:53",
+      "actualizado": "mié 30/12 19:54",
       "aviso": "",
       "relanzado": "sáb 19/12 17:38"
     }
   },
-  "comprobado": "30/12/2026 19:32"
+  "comprobado": "30/12/2026 20:31"
 }
