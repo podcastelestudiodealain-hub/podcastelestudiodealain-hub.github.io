@@ -1,5 +1,5 @@
 {
-  "generado": "31/12/2026 01:17",
+  "generado": "31/12/2026 02:15",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -581,6 +581,12 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "31/12 01:58",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52874799012"
+      },
+      {
         "cuando": "31/12 01:12",
         "tipo": "automática",
         "resultado": "ok",
@@ -663,12 +669,6 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52801940386"
-      },
-      {
-        "cuando": "30/12 17:27",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/52791642070"
       }
     ]
   },
@@ -1185,10 +1185,10 @@
       "tipo": "",
       "google": "",
       "proximaPasada": "",
-      "actualizado": "mié 30/12 22:44",
+      "actualizado": "jue 31/12 01:58",
       "aviso": "",
       "relanzado": "sáb 19/12 17:38"
     }
   },
-  "comprobado": "31/12/2026 01:17"
+  "comprobado": "31/12/2026 02:15"
 }
