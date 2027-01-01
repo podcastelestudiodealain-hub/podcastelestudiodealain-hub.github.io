@@ -1,5 +1,5 @@
 {
-  "generado": "01/01/2027 19:01",
+  "generado": "01/01/2027 19:52",
   "errores": [],
   "instagram": {
     "semaforo": "verde",
@@ -581,6 +581,24 @@
     ],
     "ejecuciones": [
       {
+        "cuando": "01/01 19:50",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/53183350264"
+      },
+      {
+        "cuando": "01/01 19:18",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/53179419720"
+      },
+      {
+        "cuando": "01/01 19:12",
+        "tipo": "automática",
+        "resultado": "ok",
+        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/53178599163"
+      },
+      {
         "cuando": "01/01 18:53",
         "tipo": "automática",
         "resultado": "ok",
@@ -651,24 +669,6 @@
         "tipo": "automática",
         "resultado": "ok",
         "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/53125733595"
-      },
-      {
-        "cuando": "01/01 10:52",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/53121888686"
-      },
-      {
-        "cuando": "01/01 10:30",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/53119576856"
-      },
-      {
-        "cuando": "01/01 08:54",
-        "tipo": "automática",
-        "resultado": "ok",
-        "url": "https://github.com/podcastelestudiodealain-hub/reels-instagram/actions/runs/53109581337"
       }
     ]
   },
@@ -1185,10 +1185,10 @@
       "tipo": "",
       "google": "",
       "proximaPasada": "",
-      "actualizado": "vie 01/01 16:51",
+      "actualizado": "vie 01/01 19:50",
       "aviso": "",
       "relanzado": "sáb 19/12 17:38"
     }
   },
-  "comprobado": "01/01/2027 19:01"
+  "comprobado": "01/01/2027 19:52"
 }
